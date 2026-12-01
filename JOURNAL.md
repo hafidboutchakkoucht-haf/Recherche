@@ -2,6 +2,12 @@
 
 Entrées les plus récentes en haut. Chaque conversation ajoute une entrée à la fin de son travail.
 
+## 2026-12-01 — Nouvelle étude : « Juger la génération Z »
+- Ajout de l'étude de droit pénal comparé (Maroc, Kenya, Népal, Madagascar ; contrôles : Philippines, Pérou), 25 pages, dans les quatre langues (présentation, chiffres, plan, mots-clés, citation, BibTeX/RIS).
+- PDF déposé dans `telechargements/` avec les métadonnées au nom de l'auteur ; recueil régénéré (140 pages).
+- Chiffres de la page sans espace ni mot (« 2480 », « 8 », « 6 ») pour un affichage correct en arabe.
+- Proposition en attente : reprise éditoriale et nouvelle mise en page des quatre études déjà publiées.
+
 ## 2026-11-25 — CNFPT nommé à la demande de l'auteur
 - « Formation continue » : gestion de projet (CNFPT, Toulouse), dans les quatre langues. L'auteur a demandé de préciser l'organisme ; règle de CLAUDE.md mise à jour.
 

@@ -29,6 +29,74 @@ TOPICS = {
 }
 
 PUBLICATIONS = [
+    {'slug': 'juger-la-generation-z',
+     'topic': 'droit',
+     'year': '2026',
+     'date': '2026-12-01',
+     'pages': 25,
+     'pdf': 'boutchakkoucht-2026-juger-la-generation-z.pdf',
+     'lang_note': {'fr': 'Texte en français', 'en': 'Full text in French'},
+     'date_txt': {'fr': '1er décembre 2026', 'en': '1 December 2026'},
+     'type': {'fr': 'Étude de droit pénal comparé', 'en': 'Comparative criminal law study'},
+     'title': {'fr': 'Juger la génération Z', 'en': 'Judging Generation Z'},
+     'subtitle': {'fr': 'La réponse pénale aux mobilisations de 2025 au Maroc, au Kenya, au Népal et à Madagascar',
+                  'en': 'The criminal justice response to the 2025 protests in Morocco, Kenya, Nepal and Madagascar'},
+     'strap': {'fr': 'Droit pénal comparé, sociologie de la répression et justice politique', 'en': 'Comparative criminal law, sociology of repression and political justice'},
+     'abstract': {'fr': 'Entre juin et octobre 2025, des mobilisations se réclamant de la « génération Z » ont secoué le Kenya, le Népal, Madagascar et le Maroc. Nées en ligne, dépourvues de dirigeants '
+                        'reconnus et centrées sur les services publics, elles présentaient une forme comparable ; les réponses pénales qu’elles ont suscitées ont pourtant profondément divergé. Cette '
+                        'étude en examine les formes juridiques : qualifications retenues, procédures suivies, peines prononcées. Combinant la méthode fonctionnelle du droit comparé et la méthode de la '
+                        'différence, sur un corpus couvrant la période de juin 2025 à novembre 2026, elle dégage quatre idéaux-types : l’absorption judiciaire de masse (Maroc), l’exceptionnalisation '
+                        'antiterroriste (Kenya), l’inversion partielle de la charge pénale (Népal) et la confiscation de la justice par le pouvoir militaire (Madagascar). Deux cas de contrôle, les '
+                        'Philippines et le Pérou, conduisent à y ajouter une troisième dimension, l’intensité de la réponse.',
+                  'en': 'Between June and October 2025, protests claiming the “Gen Z” label swept Kenya, Nepal, Madagascar and Morocco. Born online, leaderless and focused on public services, they '
+                        'shared a common form, yet the criminal responses they triggered diverged sharply. This study examines the legal forms of that response: the offences charged, the procedures '
+                        'followed and the sentences imposed. Combining functional comparative law with the method of difference, on a corpus running from June 2025 to November 2026, it identifies four '
+                        'ideal types: mass judicial absorption (Morocco), counter-terrorism exceptionalisation (Kenya), partial inversion of criminal accountability (Nepal) and the confiscation of '
+                        'justice by military power (Madagascar). Two control cases, the Philippines and Peru, call for a third dimension: the intensity of the response.'},
+     'comment': {'fr': 'Cette étude déplace le regard de la rue vers le prétoire. Là où l’on a surtout compté les morts et les arrestations, elle examine les qualifications, les procédures et les '
+                       'peines, et montre qu’à forme de mobilisation égale, c’est l’autorité qui contrôle les poursuites qui fait la différence. Son point de départ en donne la mesure : un jugement '
+                       'rendu à Casablanca où la peine coïncide exactement avec la détention déjà purgée.',
+                 'en': 'This study shifts the focus from the street to the courtroom. Where most accounts have counted deaths and arrests, it examines charges, procedures and sentences, and shows that '
+                       'for protests of similar form, what makes the difference is the authority that controls prosecutions. Its starting point sets the tone: a Casablanca judgment in which the sentence '
+                       'exactly matched the time already spent in pre-trial detention.'},
+     'points': {'fr': ['Au Maroc, 2 480 personnes ont été présentées au parquet après les manifestations de GenZ 212, sur le fondement du droit commun de l’ordre public : rébellion, outrage, '
+                       'attroupement armé, incitation.',
+                       'Au Kenya, l’État a mobilisé la loi antiterroriste contre des manifestants, avant que le parquet et certains juges ne freinent ces poursuites.',
+                       'Au Népal, la chute du gouvernement a tourné une partie des poursuites vers l’ancien Premier ministre ; à Madagascar, le pouvoir militaire issu de la crise a poursuivi les '
+                       'militants eux-mêmes.',
+                       'Faute de meneurs identifiables, les États reconstruisent des responsables par l’incitation, le complot ou la facilitation du terrorisme : c’est la « recherche du chef absent ».'],
+                'en': ['In Morocco, 2,480 people were brought before prosecutors after the GenZ 212 protests, under ordinary public-order law: rebellion, contempt, armed gathering, incitement.',
+                       'In Kenya, the State used counter-terrorism law against protesters, before prosecutors and some judges reined these cases in.',
+                       'In Nepal, the fall of the government turned part of the prosecutions towards the former prime minister; in Madagascar, the military power born of the crisis prosecuted the '
+                       'activists themselves.',
+                       'Lacking identifiable leaders, states reconstruct responsibility through incitement, conspiracy or terrorism-facilitation charges: the “search for the absent leader”.']},
+     'readers': {'fr': 'Chercheurs en droit pénal, en science politique et en sociologie des mobilisations, magistrats et avocats, journalistes, organisations de défense des droits humains et décideurs '
+                       'publics.',
+                 'en': 'Researchers in criminal law, political science and the sociology of protest, judges and lawyers, journalists, human rights organisations and policy-makers.'},
+     'figures': [('2480', {'fr': 'personnes présentées au parquet au Maroc après GenZ 212', 'en': 'people brought before prosecutors in Morocco after GenZ 212'}),
+                 ('8', {'fr': 'mois ferme, soit la durée exacte de la détention déjà purgée, Casablanca, juin 2026', 'en': 'months in prison, exactly the time already served, Casablanca, June 2026'}),
+                 ('6', {'fr': 'pays étudiés : quatre cas principaux et deux cas de contrôle', 'en': 'countries studied: four main cases and two control cases'}),
+                 ('75', {'fr': 'sources numérotées', 'en': 'numbered sources'})],
+     'outline': {'fr': ['Introduction',
+                        'Cadre théorique et méthodologie',
+                        'Quatre mobilisations, une même grammaire',
+                        'Les qualifications pénales mobilisées',
+                        'Le temps et la mesure de la sanction',
+                        'Typologie exploratoire : quatre idéaux-types et deux cas de contrôle',
+                        'Conclusion',
+                        'Bibliographie'],
+                 'en': ['Introduction',
+                        'Theoretical framework and method',
+                        'Four mobilisations, one grammar',
+                        'The criminal charges used',
+                        'Time and the measure of punishment',
+                        'Exploratory typology: four ideal types and two control cases',
+                        'Conclusion',
+                        'Bibliography']},
+     'keywords': {'fr': ['génération Z', 'GenZ 212', 'droit pénal comparé', 'liberté de réunion', 'justice politique', 'détention provisoire', 'Maroc', 'Kenya', 'Népal', 'Madagascar'],
+                  'en': ['Generation Z', 'GenZ 212', 'comparative criminal law', 'freedom of assembly', 'political justice', 'pre-trial detention', 'Morocco', 'Kenya', 'Nepal', 'Madagascar']},
+     'cite_title': 'Juger la génération Z. La réponse pénale aux mobilisations de 2025 au Maroc, au Kenya, au Népal et à Madagascar',
+     'cite_tail': {'fr': 'Étude de droit pénal comparé, 1er décembre 2026.', 'en': 'Comparative criminal law study, 1 December 2026.'}},
     {
         "slug": "france-2027", "topic": "science", "year": "2026", "date": "2026-11-17", "pages": 20,
         "pdf": "boutchakkoucht-2026-france-2027.pdf", "poster": "assets/affiches/france-2027-{lang}.jpg",

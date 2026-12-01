@@ -28,6 +28,65 @@ DISCLAIMER = {
 }
 
 PUBS = {
+    'juger-la-generation-z': {'lang_note': {'es': 'Texto en francés', 'ar': 'النص الكامل بالفرنسية'},
+     'date_txt': {'es': '1 de diciembre de 2026', 'ar': '1 دجنبر 2026'},
+     'type': {'es': 'Estudio de derecho penal comparado', 'ar': 'دراسة في القانون الجنائي المقارن'},
+     'title': {'es': 'Juzgar a la generación Z', 'ar': 'محاكمة جيل زد'},
+     'subtitle': {'es': 'La respuesta penal a las movilizaciones de 2025 en Marruecos, Kenia, Nepal y Madagascar', 'ar': 'الاستجابة الجنائية لاحتجاجات 2025 في المغرب وكينيا والنيبال ومدغشقر'},
+     'strap': {'es': 'Derecho penal comparado, sociología de la represión y justicia política', 'ar': 'القانون الجنائي المقارن، وسوسيولوجيا القمع، والعدالة السياسية'},
+     'abstract': {'es': 'Entre junio y octubre de 2025, movilizaciones que se reivindicaban de la «generación Z» sacudieron Kenia, Nepal, Madagascar y Marruecos. Nacidas en internet, sin dirigentes '
+                        'reconocidos y centradas en los servicios públicos, tenían una forma comparable; sin embargo, las respuestas penales que suscitaron divergieron profundamente. Este estudio '
+                        'examina sus formas jurídicas: los delitos imputados, los procedimientos seguidos y las penas impuestas. Combinando el método funcional del derecho comparado y el método de la '
+                        'diferencia, sobre un corpus que abarca de junio de 2025 a noviembre de 2026, identifica cuatro tipos ideales: la absorción judicial masiva (Marruecos), la excepcionalización '
+                        'antiterrorista (Kenia), la inversión parcial de la responsabilidad penal (Nepal) y la confiscación de la justicia por el poder militar (Madagascar). Dos casos de control, '
+                        'Filipinas y Perú, llevan a añadir una tercera dimensión: la intensidad de la respuesta.',
+                  'ar': 'بين يونيو وأكتوبر 2025، هزّت احتجاجات تنتسب إلى «جيل زد» كلًّا من كينيا والنيبال ومدغشقر والمغرب. وُلدت هذه الاحتجاجات على الإنترنت، بلا قيادات معروفة، وتمحورت حول الخدمات '
+                        'العمومية، فجاءت متقاربة في شكلها؛ غير أن الاستجابات الجنائية التي أثارتها تباينت تباينًا عميقًا. تدرس هذه الدراسة أشكالها القانونية: التكييفات المعتمدة، والمساطر المتبعة، '
+                        'والعقوبات الصادرة. وبالجمع بين المنهج الوظيفي في القانون المقارن ومنهج الاختلاف، وعلى متن يمتد من يونيو 2025 إلى نونبر 2026، تستخلص أربعة أنماط مثالية: الاستيعاب القضائي الواسع '
+                        '(المغرب)، والاستثناء عبر قانون مكافحة الإرهاب (كينيا)، والانقلاب الجزئي للمسؤولية الجنائية (النيبال)، ومصادرة العدالة من قِبل السلطة العسكرية (مدغشقر). وتدفع حالتا مراقبة، '
+                        'الفلبين والبيرو، إلى إضافة بُعد ثالث: شدّة الاستجابة.'},
+     'comment': {'es': 'Este estudio desplaza la mirada de la calle a la sala de audiencias. Donde se han contado sobre todo muertos y detenciones, examina imputaciones, procedimientos y penas, y '
+                       'muestra que, a igual forma de movilización, lo que marca la diferencia es la autoridad que controla las acusaciones. Su punto de partida lo resume: una sentencia dictada en '
+                       'Casablanca en la que la pena coincide exactamente con la prisión preventiva ya cumplida.',
+                 'ar': 'تنقل هذه الدراسة النظر من الشارع إلى قاعة المحكمة. فحيث انصبّ الاهتمام على عدّ القتلى والاعتقالات، تفحص الدراسة التكييفات والمساطر والعقوبات، وتبيّن أنه مع تشابه شكل الاحتجاج، '
+                       'فإن ما يصنع الفارق هو السلطة التي تتحكم في المتابعات. ونقطة انطلاقها تختزل ذلك: حكم صادر بالدار البيضاء جاءت فيه العقوبة مطابقة تمامًا لمدة الاعتقال الاحتياطي التي قضاها '
+                       'المتهمون.'},
+     'points': {'es': ['En Marruecos, 2 480 personas fueron puestas a disposición de la fiscalía tras las manifestaciones de GenZ 212, sobre la base del derecho común del orden público: rebelión, '
+                       'ultraje, reunión armada, incitación.',
+                       'En Kenia, el Estado recurrió a la ley antiterrorista contra manifestantes, antes de que la fiscalía y algunos jueces frenaran esas acusaciones.',
+                       'En Nepal, la caída del gobierno orientó parte de las acusaciones hacia el ex primer ministro; en Madagascar, el poder militar surgido de la crisis persiguió a los propios '
+                       'activistas.',
+                       'A falta de líderes identificables, los Estados reconstruyen responsables mediante la incitación, la conspiración o la facilitación del terrorismo: es la «búsqueda del líder '
+                       'ausente».'],
+                'ar': ['في المغرب، قُدِّم 2480 شخصًا أمام النيابة العامة بعد احتجاجات جيل زد 212، على أساس القانون الجنائي العادي المتعلق بالنظام العام: العصيان، والإهانة، والتجمهر المسلح، والتحريض.',
+                       'في كينيا، لجأت الدولة إلى قانون مكافحة الإرهاب في مواجهة المحتجين، قبل أن تكبح النيابة العامة وبعض القضاة هذه المتابعات.',
+                       'في النيبال، وجّه سقوط الحكومة جزءًا من المتابعات نحو رئيس الوزراء السابق؛ وفي مدغشقر، تابعت السلطة العسكرية المنبثقة عن الأزمة النشطاء أنفسهم.',
+                       'في غياب قادة معروفين، تعيد الدول بناء مسؤولين عبر تهم التحريض أو المؤامرة أو تسهيل الإرهاب: إنه «البحث عن القائد الغائب».']},
+     'readers': {'es': 'Investigadores en derecho penal, ciencia política y sociología de las movilizaciones, jueces y abogados, periodistas, organizaciones de derechos humanos y responsables públicos.',
+                 'ar': 'الباحثون في القانون الجنائي والعلوم السياسية وسوسيولوجيا الحركات الاحتجاجية، والقضاة والمحامون، والصحفيون، ومنظمات حقوق الإنسان، وصنّاع القرار العمومي.'},
+     'figures': [{'es': 'personas puestas a disposición de la fiscalía en Marruecos tras GenZ 212', 'ar': 'شخصًا قُدِّموا أمام النيابة العامة في المغرب بعد جيل زد 212'},
+                 {'es': 'meses de prisión firme, exactamente la prisión preventiva ya cumplida, Casablanca, junio de 2026', 'ar': 'أشهر حبسًا نافذًا، أي مدة الاعتقال الاحتياطي المقضية بالضبط، الدار البيضاء، يونيو 2026'},
+                 {'es': 'países estudiados: cuatro casos principales y dos casos de control', 'ar': 'دول مدروسة: أربع حالات رئيسية وحالتا مراقبة'},
+                 {'es': 'fuentes numeradas', 'ar': 'مصدرًا مرقّمًا'}],
+     'outline': {'es': ['Introducción',
+                        'Marco teórico y metodología',
+                        'Cuatro movilizaciones, una misma gramática',
+                        'Las calificaciones penales utilizadas',
+                        'El tiempo y la medida de la sanción',
+                        'Tipología exploratoria: cuatro tipos ideales y dos casos de control',
+                        'Conclusión',
+                        'Bibliografía'],
+                 'ar': ['مقدمة',
+                        'الإطار النظري والمنهجية',
+                        'أربعة احتجاجات ونحو واحد',
+                        'التكييفات الجنائية المعتمدة',
+                        'الزمن ومقدار العقوبة',
+                        'تصنيف استكشافي: أربعة أنماط مثالية وحالتا مراقبة',
+                        'خاتمة',
+                        'المراجع']},
+     'keywords': {'es': ['generación Z', 'GenZ 212', 'derecho penal comparado', 'libertad de reunión', 'justicia política', 'prisión preventiva', 'Marruecos', 'Kenia', 'Nepal', 'Madagascar'],
+                  'ar': ['جيل زد', 'جيل زد 212', 'القانون الجنائي المقارن', 'حرية التجمع', 'العدالة السياسية', 'الاعتقال الاحتياطي', 'المغرب', 'كينيا', 'النيبال', 'مدغشقر']},
+     'cite_tail': {'es': 'Estudio de derecho penal comparado, 1 de diciembre de 2026.', 'ar': 'دراسة في القانون الجنائي المقارن، 1 دجنبر 2026.'}},
     "france-2027": {
         "lang_note": {"es": "Texto en francés", "ar": "النص الكامل بالفرنسية"},
         "date_txt": {"es": "17 de noviembre de 2026", "ar": "17 نونبر 2026"},
