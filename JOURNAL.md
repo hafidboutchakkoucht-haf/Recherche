@@ -2,6 +2,12 @@
 
 Entrées les plus récentes en haut. Chaque conversation ajoute une entrée à la fin de son travail.
 
+## 2026-12-10 — Nouvelle ressource : « La géopolitique en 50 fiches »
+- Page `geopolitique/` (sommaire, plan en 9 thèmes, recherche et filtres) et 50 pages de fiches : l’essentiel, repères datés, analyse, lecture critique, notions clés, sources numérotées, citation, fiche précédente et suivante.
+- Données dans `geopolitique.json`, libellés dans `geopolitique.py`, génération dans `build.py` ; actualité arrêtée au 9 décembre 2026.
+- Page en français seulement : lien ajouté dans les Ressources de l’accueil des quatre langues, avec la mention « en français ». Compteurs de l’accueil inchangés.
+- À faire si l’auteur le souhaite : traductions anglaise, espagnole et arabe des 50 fiches ; version PDF imprimable.
+
 ## 2026-12-01 — Nouvelle étude : « Juger la génération Z »
 - Ajout de l'étude de droit pénal comparé (Maroc, Kenya, Népal, Madagascar ; contrôles : Philippines, Pérou), 25 pages, dans les quatre langues (présentation, chiffres, plan, mots-clés, citation, BibTeX/RIS).
 - PDF déposé dans `telechargements/` avec les métadonnées au nom de l'auteur ; recueil régénéré (140 pages).

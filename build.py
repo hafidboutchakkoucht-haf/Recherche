@@ -186,8 +186,8 @@ def home(lang):
     rb, s_ = featured_series()
     jv = f"{r}{VID_DIR[lang]}/#{rb['id']}" if rb else f"{r}{VID_DIR[lang]}/"
     n_lex = sum(len(v) for v in LX.TERMS.values())
-    res_href = {"fiches": f"{r}{ACC.FI_DIR[lang]}/", "lexique": f"{r}{LX.L_DIR[lang]}/", "videos": f"{r}{VID_DIR[lang]}/", "jeunesses": jv, "enquete": f"{r}enquete/"}
-    res_n = {"fiches": len(FICHES) + len(FICHES_FR), "lexique": n_lex, "videos": n_videos, "jeunesses": 0, "enquete": 0}
+    res_href = {"geo": f"{r}{GEO.G_DIR}/", "fiches": f"{r}{ACC.FI_DIR[lang]}/", "lexique": f"{r}{LX.L_DIR[lang]}/", "videos": f"{r}{VID_DIR[lang]}/", "jeunesses": jv, "enquete": f"{r}enquete/"}
+    res_n = {"geo": len(GEO.FICHES), "fiches": len(FICHES) + len(FICHES_FR), "lexique": n_lex, "videos": n_videos, "jeunesses": 0, "enquete": 0}
     res = "".join(f'<li id="{k_}"><a href="{res_href[k_]}">{e(t)}</a><span>{e(d.format(n=res_n[k_]))}</span></li>' for k_, t, d in a["res"])
     axes = "".join(f'<div class="axe"><h3>{e(x[lang][0])}</h3><p>{e(x[lang][1])}</p>' + (f'<p class="axe-links"><a href="{jv}">{e(a["axe_links"].split(" · ")[0])}</a> · <a href="{r}enquete/">{e(a["axe_links"].split(" · ")[1])}</a></p>' if i == len(AXES) - 1 else "") + '</div>' for i, x in enumerate(AXES))
     body = f"""<div class="wrap hero2">
@@ -273,6 +273,101 @@ def fiches_page(lang):
   <p class="small" style="margin-top:18px">{e(u['f_updated'])} {e(u['f_updated_fr'])} {e(u['f_disc'])}</p>
 </div>"""
     page(lang, path, ACC.FI_DIR, f"{a['fi_title']} — {AUTHOR} · {SITE_TITLE[lang]}", u["f_p"][:155].rsplit(" ", 1)[0] + "…", body)
+
+
+import re as _re  # noqa: E402
+import geopolitique as GEO  # noqa: E402
+
+GEO_ALT = {"fr": GEO.G_DIR, "en": "en", "es": "es", "ar": "ar"}
+
+
+def geo_notes(s, pre=""):
+    return _re.sub(r"\s?\[(\d)\]", lambda m: f'<sup><a href="{pre}#n{m.group(1)}">{m.group(1)}</a></sup>', e(s))
+
+
+def geo_plan(r, current=0):
+    n = len(GEO.FICHES)
+    segs = []
+    for i, t in enumerate(GEO.THEMES, 1):
+        fs = [f for f in GEO.FICHES if f["theme"] == i]
+        cls = "on" if i == current else ""
+        segs.append(f'<a class="{cls}" href="{r}{GEO.G_DIR}/#theme-{i}" style="flex:{len(fs)}" title="{e(t)}"><b>{i}</b><span>{fs[0]["n"]}–{fs[-1]["n"]}</span></a>')
+    return f'<nav class="gplan" aria-label="{GEO.TXT["plan"]}">{"".join(segs)}</nav>'
+
+
+def geo_index():
+    T = GEO.TXT
+    path = GEO.G_DIR
+    r = "../"
+    n_src = sum(len(f["sources"]) for f in GEO.FICHES)
+    filt = f'<button class="f" type="button" data-f="all" aria-pressed="true">{T["all"]}</button>' + "".join(
+        f'<button class="f" type="button" data-f="th:{i}" aria-pressed="false" title="{e(t)}">{T["theme"]} {i}</button>' for i, t in enumerate(GEO.THEMES, 1))
+    secs = ""
+    for i, t in enumerate(GEO.THEMES, 1):
+        fs = [f for f in GEO.FICHES if f["theme"] == i]
+        items = "".join(f"""
+      <li data-item data-th="{i}" data-text="{e(GEO.search_text(f).lower())}"><a href="{f['slug']}/"><span class="gn">{T['fiche']} {f['n']}</span><strong>{e(f['title'])}</strong><span class="gk">{e(f['essentiel'].split('. ')[0].rstrip('.'))}.</span></a></li>""" for f in fs)
+        secs += f"""
+  <section class="gtheme" id="theme-{i}"><h2><span>{T['theme']} {i}</span>{e(t)}</h2>
+    <ol class="glist">{items}
+    </ol></section>"""
+    ld = {"@context": "https://schema.org", "@type": "CreativeWorkSeries", "name": T["title"], "author": {"@type": "Person", "name": AUTHOR},
+          "inLanguage": "fr", "url": f"{SITE}/{path}/", "description": T["lead"],
+          "hasPart": [{"@type": "LearningResource", "name": f["title"], "url": f"{SITE}/{path}/{f['slug']}/", "position": f["n"]} for f in GEO.FICHES]}
+    body = f"""<div class="wrap article geo" id="geo" data-library>
+  <p class="label">{len(GEO.FICHES)} fiches · {len(GEO.THEMES)} thèmes · édition de {GEO.EDITION}</p>
+  <h1>{T['title']}</h1>
+  <p class="sub">{T['sub']}</p>
+  <p class="lead">{T['lead']}</p>
+  <dl class="stats gstats"><div><dt>{len(GEO.FICHES)}</dt><dd>fiches</dd></div><div><dt>{len(GEO.THEMES)}</dt><dd>thèmes</dd></div><div><dt>{n_src}</dt><dd>sources citées</dd></div><div><dt>{sum(len(f['reperes']) for f in GEO.FICHES)}</dt><dd>repères datés</dd></div></dl>
+  <h2 class="sec">{T['plan']}</h2>
+  {geo_plan(r)}
+  <ol class="glegend">{''.join(f'<li><a href="#theme-{i}">{e(t)}</a></li>' for i, t in enumerate(GEO.THEMES, 1))}</ol>
+  <div class="toolbar" style="margin-top:36px"><input class="search" type="search" placeholder="{T['search']}" aria-label="{T['search']}"><div class="filters">{filt}</div></div>
+  {secs}
+  <p class="empty" hidden>{T['none']}</p>
+  <p class="small gmethod">{T['method']}</p>
+</div>"""
+    page("fr", path, GEO_ALT, f"{T['title']} — {AUTHOR} · {SITE_TITLE['fr']}", T["lead"][:155].rsplit(" ", 1)[0] + "…", body, alternates=False,
+         head_extra=f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>')
+
+
+def geo_fiche(f, prev, nxt):
+    T = GEO.TXT
+    path = f"{GEO.G_DIR}/{f['slug']}"
+    r = "../../"
+    th = GEO.THEMES[f["theme"] - 1]
+    reps = "".join(f'<li><b>{e(x["date"])}</b><span>{e(x["texte"])}<sup><a href="#n{x["note"]}">{x["note"]}</a></sup></span></li>' for x in f["reperes"])
+    src = "".join(f'<li id="n{j}">{e(s)}</li>' for j, s in enumerate(f["sources"], 1))
+    url = f"{SITE}/{path}/"
+    cite = f"Boutchakkoucht H., « {f['title']} », La géopolitique en 50 fiches, fiche {f['n']}, {GEO.EDITION}. {url}"
+    ld = {"@context": "https://schema.org", "@type": "LearningResource", "name": f["title"], "description": f["essentiel"], "inLanguage": "fr", "url": url,
+          "author": {"@type": "Person", "name": AUTHOR}, "position": f["n"], "keywords": ", ".join(f["notions"]),
+          "isPartOf": {"@type": "CreativeWorkSeries", "name": T["title"], "url": f"{SITE}/{GEO.G_DIR}/"}}
+    body = f"""<div class="wrap article geo gf">
+  <p class="label"><a href="../">{T['title']}</a> · {T['fiche']} {f['n']} / {len(GEO.FICHES)}</p>
+  {geo_plan(r, f['theme'])}
+  <p class="gtag">{T['theme']} {f['theme']} · {e(th)}</p>
+  <h1>{e(f['title'])}</h1>
+  <p class="gkey"><span>{T['essentiel']}</span>{e(f['essentiel'])}</p>
+  <div class="cols gcols">
+    <div class="body">
+      <h2 class="sec">{T['analyse']}</h2>
+      {''.join(f'<p>{geo_notes(p)}</p>' for p in f['analyse'])}
+      <div class="gcrit"><h2 class="sec">{T['critique']}</h2><p>{geo_notes(f['critique'])}</p></div>
+      <h2 class="sec">{T['citer']}</h2><p class="cite">{e(cite)}</p>
+    </div>
+    <aside>
+      <h2 class="sec">{T['reperes']}</h2><ul class="greps">{reps}</ul>
+      <h2 class="sec">{T['notions']}</h2><ul class="kw">{''.join(f'<li>{e(n)}</li>' for n in f['notions'])}</ul>
+      <h2 class="sec">{T['sources']}</h2><ol class="gsrc">{src}</ol>
+    </aside>
+  </div>
+  <nav class="pager" aria-label="{T['back']}"><a href="../{prev['slug']}/"><span class="label">← {T['prev']} · {prev['n']}</span><strong>{e(prev['title'])}</strong></a><a href="../{nxt['slug']}/"><span class="label">{T['next']} · {nxt['n']} →</span><strong>{e(nxt['title'])}</strong></a></nav>
+  <p class="gback"><a class="chip" href="../">{T['back']}</a></p>
+</div>"""
+    page("fr", path, {"fr": path, "en": "en", "es": "es", "ar": "ar"}, f"{f['title']} — {T['title']} · {AUTHOR}", f["essentiel"][:155].rsplit(" ", 1)[0] + "…", body,
+         alternates=False, og_type="article", head_extra=f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>')
 
 
 JV = {"fr": dict(watch="Voir les épisodes", study="Lire l'étude", survey="Répondre à l'enquête", series="Voir la série", film="La série en un film (16:9)"),
@@ -755,6 +850,9 @@ for i, f in enumerate(FICHES):
 for i, f in enumerate(FICHES_FR):
     fiche_fr_page(f, FICHES_FR[i - 1], FICHES_FR[(i + 1) % len(FICHES_FR)])
 print_fr()
+geo_index()
+for i, f in enumerate(GEO.FICHES):
+    geo_fiche(f, GEO.FICHES[i - 1], GEO.FICHES[(i + 1) % len(GEO.FICHES)])
 
 for lang in LANGS:
     lex_page(lang)
@@ -780,7 +878,7 @@ for p in PUBLICATIONS:
 write("CNAME", SITE.replace("https://", "") + "\n")
 write(".nojekyll", "")
 write("assets/icon.svg", '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="#7A1F2B"/><path d="M10 20h18c8 0 10-6 16-6s6 6 10 6M10 32h18c8 0 10 7 16 7s6-7 10-7M10 44h18c8 0 10-6 16-6s6 6 10 6" fill="none" stroke="#F6F2EA" stroke-width="3.2" stroke-linecap="round"/></svg>\n')
-urls = [f"{SITE}/{HOME[l] + '/' if HOME[l] else ''}" for l in LANGS] + [f"{SITE}/{VID_DIR[l]}/" for l in LANGS] + [f"{SITE}/{FILM_URL}"] + [f"{SITE}/{PUB_DIR[l]}/{p['slug']}/" for l in LANGS for p in PUBLICATIONS] + [f"{SITE}/fiches/{f['slug']}/" for f in FICHES] + [f"{SITE}/fiches-france/{f['slug']}/" for f in FICHES_FR] + [f"{SITE}/{LX.L_DIR[l]}/" for l in LANGS] + [f"{SITE}/{AB_DIR[l]}/" for l in LANGS] + [f"{SITE}/{ACC.FI_DIR[l]}/" for l in LANGS] + [f"{SITE}/enquete/"] + ([f"{SITE}/{QZ.Q_DIR[l]}/" for l in LANGS] if QZ.ENDPOINT else [])
+urls = [f"{SITE}/{HOME[l] + '/' if HOME[l] else ''}" for l in LANGS] + [f"{SITE}/{VID_DIR[l]}/" for l in LANGS] + [f"{SITE}/{FILM_URL}"] + [f"{SITE}/{PUB_DIR[l]}/{p['slug']}/" for l in LANGS for p in PUBLICATIONS] + [f"{SITE}/fiches/{f['slug']}/" for f in FICHES] + [f"{SITE}/fiches-france/{f['slug']}/" for f in FICHES_FR] + [f"{SITE}/{LX.L_DIR[l]}/" for l in LANGS] + [f"{SITE}/{AB_DIR[l]}/" for l in LANGS] + [f"{SITE}/{ACC.FI_DIR[l]}/" for l in LANGS] + [f"{SITE}/{GEO.G_DIR}/"] + [f"{SITE}/{GEO.G_DIR}/{f['slug']}/" for f in GEO.FICHES] + [f"{SITE}/enquete/"] + ([f"{SITE}/{QZ.Q_DIR[l]}/" for l in LANGS] if QZ.ENDPOINT else [])
 write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f"  <url><loc>{x}</loc></url>\n" for x in urls) + "</urlset>\n")
 write("robots.txt", f"User-agent: *\nAllow: /\nSitemap: {SITE}/sitemap.xml\n")
 entries = "".join(f"""  <entry><title>{e(p['title']['fr'])}</title><link href="{SITE}/publications/{p['slug']}/"/><id>{SITE}/publications/{p['slug']}/</id><updated>{p['date'] if len(p['date']) > 4 else p['date'] + '-01-01'}T00:00:00Z</updated><summary>{e(p['comment']['fr'])}</summary></entry>\n""" for p in PUBLICATIONS)

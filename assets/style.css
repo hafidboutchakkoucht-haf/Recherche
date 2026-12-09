@@ -423,3 +423,45 @@ section.s2{border-top:0;margin-top:0;padding:clamp(48px,7vw,80px) 0 0}
 @media (max-width:760px){.hero2{grid-template-columns:1fr}.hero-img{max-width:200px;grid-row:1}.s2g{grid-template-columns:1fr}.cvlist div{grid-template-columns:1fr}}
 [dir="rtl"] .hero2 .kick,[dir="rtl"] .links,[dir="rtl"] .bmeta,[dir="rtl"] .bact,[dir="rtl"] .bfoot,[dir="rtl"] .reslist span,[dir="rtl"] .cvlist dt,[dir="rtl"] .axe .axe-links,[dir="rtl"] .hero2 .rolehero{font-family:inherit}
 [dir="rtl"] .hero2 h1{font-family:var(--serif)}
+
+/* La géopolitique en 50 fiches */
+.geo .lead{max-width:44rem}
+.gstats{margin-top:2em}
+.gplan{display:flex;gap:3px;margin:1.2em 0 0;height:54px}
+.gplan a{display:flex;flex-direction:column;justify-content:center;align-items:center;text-decoration:none;color:var(--ink);background:color-mix(in srgb,var(--accent) 10%,var(--paper));border-bottom:3px solid color-mix(in srgb,var(--accent) 35%,transparent);min-width:0;line-height:1.1;transition:background .2s}
+.gplan a:nth-child(even){background:color-mix(in srgb,var(--accent) 18%,var(--paper))}
+.gplan a:hover,.gplan a.on{background:var(--accent);color:var(--on-accent);border-bottom-color:var(--accent)}
+.gplan b{font:500 1.15rem var(--serif)}.gplan span{font:500 .68rem var(--sans);opacity:.75}
+.gf .gplan{height:34px;margin:1em 0 1.6em}.gf .gplan span{display:none}.gf .gplan b{font-size:.9rem}
+.glegend{columns:3 16rem;column-gap:32px;margin:1.2em 0 0;padding-inline-start:1.3em;font:400 .9rem/1.5 var(--sans)}
+.glegend li{break-inside:avoid;margin-bottom:.35em}.glegend li::marker{color:var(--accent-ink);font-weight:600}
+.glegend a{color:var(--ink);text-decoration:none}.glegend a:hover{color:var(--accent-ink);text-decoration:underline}
+.gtheme{margin-top:clamp(36px,5vw,60px)}
+.gtheme:not(:has(li:not([hidden]))){display:none}
+.gtheme h2{display:grid;gap:.25em;font-size:clamp(1.5rem,3vw,2.2rem);padding-bottom:.5em;border-bottom:2px solid var(--accent)}
+.gtheme h2 span{font:600 .74rem var(--sans);letter-spacing:.08em;color:var(--accent-ink)}
+.glist{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(24px,4vw,56px)}
+.glist li{border-bottom:1px solid var(--rule)}
+.glist a{display:grid;gap:4px;padding:16px 0;text-decoration:none;color:var(--ink)}
+.glist a:hover strong{color:var(--accent-ink);text-decoration:underline;text-decoration-thickness:.06em}
+.gn{font:600 .74rem var(--sans);color:var(--accent-ink)}
+.glist strong{font:500 1.16rem/1.3 var(--serif)}
+.gk{font-size:.95rem;line-height:1.5;color:var(--muted)}
+.gmethod{margin-top:3em;max-width:46rem}
+.gtag{font:600 .8rem var(--sans);color:var(--accent-ink);margin:0}
+.gf h1{font-size:clamp(1.9rem,4.6vw,3.2rem);margin-top:.25em;max-width:24ch}
+.gkey{margin:1.4em 0 0;padding:18px 22px;border-inline-start:3px solid var(--accent);background:var(--paper2);font-size:clamp(1.1rem,1.8vw,1.28rem);line-height:1.55;max-width:52rem}
+.gkey span{display:block;font:600 .74rem var(--sans);color:var(--accent-ink);margin-bottom:.3em}
+.gcols .body p{max-width:42rem}
+.gcols sup a{font:600 .72rem var(--sans);text-decoration:none;padding-inline:1px}
+.gcrit{border-inline-start:3px solid var(--gold);padding-inline-start:18px}
+.gcrit .sec{border-top:0;padding-top:0;color:var(--gold)}
+.greps{list-style:none;margin:0;padding:0}
+.greps li{display:grid;grid-template-columns:6.4em minmax(0,1fr);gap:12px;padding:10px 0;border-bottom:1px solid var(--rule);font-size:.95rem;line-height:1.45}
+.greps b{font:600 .84rem/1.4 var(--sans);color:var(--accent-ink)}
+.gsrc{margin:0;padding-inline-start:1.3em;font:400 .84rem/1.5 var(--sans);color:var(--muted)}
+.gsrc li{margin-bottom:.6em}.gsrc li:target{color:var(--ink);background:color-mix(in srgb,var(--accent) 10%,transparent)}
+.gback{margin-top:1.6em}
+@media (max-width:760px){.glist{grid-template-columns:1fr}.gplan{height:44px}.gplan span{display:none}}
+@media print{.gplan,.pager,.gback{display:none}}
+.geo .toolbar+.gtheme{margin-top:12px}

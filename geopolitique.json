@@ -1,0 +1,2170 @@
+{
+ "themes": [
+  "Penser la géopolitique",
+  "Lire le système international",
+  "Les espaces stratégiques",
+  "Les puissances",
+  "Conflits et foyers de tension",
+  "Afrique, Méditerranée, Moyen-Orient, Amériques",
+  "Les instruments de la puissance",
+  "Les débats qui agitent notre monde en mutation",
+  "Quel ordre du monde à l’horizon 2030 et au-delà ?"
+ ],
+ "fiches": [
+  {
+   "n": 1,
+   "slug": "01-la-geopolitique-science-des-rivalites-de-pouvoir",
+   "theme": 1,
+   "title": "La géopolitique, science des rivalités de pouvoir sur des territoires",
+   "essentiel": "La géopolitique étudie les rivalités de pouvoir qui s’exercent sur des territoires, et les représentations que les acteurs s’en font. Elle n’est ni un déterminisme géographique ni une simple chronique de l’actualité.",
+   "reperes": [
+    {
+     "date": "1899",
+     "texte": "Le Suédois Rudolf Kjellén forge le terme « géopolitique »",
+     "note": 1
+    },
+    {
+     "date": "1976",
+     "texte": "Yves Lacoste fonde la revue Hérodote",
+     "note": 2
+    },
+    {
+     "date": "1993",
+     "texte": "Parution du Dictionnaire de géopolitique dirigé par Y. Lacoste",
+     "note": 1
+    }
+   ],
+   "analyse": [
+    "Le mot naît dans l’Europe impériale de la fin du XIXe siècle, où l’on pense la puissance en kilomètres carrés, en frontières et en accès aux mers. Sa compromission avec la Geopolitik allemande de l’entre-deux-guerres l’a rendu suspect : après 1945, les universités occidentales l’ont presque banni.",
+    "Sa réhabilitation passe par une redéfinition. Une situation géopolitique réunit trois éléments : un territoire disputé, des acteurs aux intérêts divergents, et des représentations — historiques, religieuses, nationales — qui donnent sens à la rivalité [1]. Cette troisième dimension est décisive. On ne se bat pas seulement pour un gisement ou un détroit, mais pour une certaine idée de soi."
+   ],
+   "critique": "La géopolitique gagne en rigueur lorsqu’elle refuse le déterminisme : la géographie pose des contraintes, elle ne dicte aucune décision. Le travers inverse guette aussi l’analyste pressé, qui réduit chaque crise à une partie d’échecs entre grandes puissances et oublie les sociétés.",
+   "notions": [
+    "Territoire",
+    "Représentations",
+    "Acteurs",
+    "Échelles d’analyse"
+   ],
+   "sources": [
+    "Lacoste Y. (dir.), Dictionnaire de géopolitique, Paris, Flammarion, 1993, introduction.",
+    "Hérodote. Revue de géographie et de géopolitique, n° 1, Paris, Maspero, 1976."
+   ]
+  },
+  {
+   "n": 2,
+   "slug": "02-les-peres-fondateurs-la-terre-contre-la-mer",
+   "theme": 1,
+   "title": "Les pères fondateurs : la terre contre la mer",
+   "essentiel": "La géopolitique classique s’organise autour d’une opposition : les puissances maritimes, qui contrôlent les flux, face aux puissances continentales, qui tiennent les masses terrestres.",
+   "reperes": [
+    {
+     "date": "1890",
+     "texte": "Mahan publie The Influence of Sea Power upon History",
+     "note": 1
+    },
+    {
+     "date": "1904",
+     "texte": "Mackinder expose sa théorie du « pivot » eurasiatique",
+     "note": 2
+    },
+    {
+     "date": "1944",
+     "texte": "Spykman, The Geography of the Peace (posthume)",
+     "note": 3
+    }
+   ],
+   "analyse": [
+    "L’amiral américain Alfred T. Mahan fait de la maîtrise des mers la clé de la grandeur : une flotte de combat, des bases, un commerce protégé [1]. Le Britannique Halford Mackinder lui répond que l’ère colombienne s’achève et que le cœur de l’Eurasie — le Heartland — devient, grâce au chemin de fer, la position décisive [2]. En 1919, il condense l’idée : qui tient l’Europe orientale commande le Heartland, qui tient le Heartland commande l’« Île-Monde » [4].",
+    "Nicholas Spykman déplace le regard vers le Rimland, ce croissant littoral qui va de l’Europe occidentale à l’Asie orientale [3]. Sa thèse inspire l’endiguement de la guerre froide. Karl Haushofer, lui, transforme ces intuitions en doctrine d’expansion, le Lebensraum, et lie durablement la discipline au nazisme."
+   ],
+   "critique": "Ces modèles reviennent dans le débat contemporain : la Chine combine une marine océanique et des corridors terrestres. Mais l’opposition terre-mer simplifie à l’excès un monde où l’espace numérique, financier et orbital pèse autant que les continents.",
+   "notions": [
+    "Heartland",
+    "Rimland",
+    "Sea power",
+    "Lebensraum"
+   ],
+   "sources": [
+    "Mahan A. T., The Influence of Sea Power upon History, 1660-1783, Boston, Little, Brown, 1890.",
+    "Mackinder H. J., « The Geographical Pivot of History », The Geographical Journal, vol. 23, n° 4, 1904, p. 421-437.",
+    "Spykman N. J., The Geography of the Peace, New York, Harcourt, Brace, 1944.",
+    "Mackinder H. J., Democratic Ideals and Reality, Londres, Constable, 1919."
+   ]
+  },
+  {
+   "n": 3,
+   "slug": "03-l-ecole-francaise-de-geopolitique",
+   "theme": 1,
+   "title": "L’école française de géopolitique",
+   "essentiel": "Autour d’Yves Lacoste, l’école française a refondé la géopolitique comme analyse des rivalités de pouvoir à toutes les échelles, de la commune au planisphère, en accordant une place centrale aux représentations.",
+   "reperes": [
+    {
+     "date": "1976",
+     "texte": "Lacoste, La géographie, ça sert, d’abord, à faire la guerre",
+     "note": 1
+    },
+    {
+     "date": "1976",
+     "texte": "Premier numéro d’Hérodote",
+     "note": 2
+    },
+    {
+     "date": "1988",
+     "texte": "Michel Foucher, Fronts et frontières",
+     "note": 3
+    }
+   ],
+   "analyse": [
+    "Le pamphlet de 1976 oppose la « géographie des professeurs », descriptive et prétendument neutre, à la « géographie des états-majors », savoir stratégique au service du pouvoir [1]. Lacoste en tire une méthode : croiser les échelles d’analyse, car un conflit ne se lit pas de la même façon sur une carte du monde et sur un plan de quartier.",
+    "L’école ouvre aussi la voie à la géopolitique interne — rivalités électorales, tensions régionales, conflits d’aménagement — et à une attention fine aux frontières, que Michel Foucher étudie comme des constructions politiques datées [3]."
+   ],
+   "critique": "Sa force tient à la souplesse de l’outil et à son ancrage dans le terrain. Sa faiblesse : une formalisation limitée, qui rend ses conclusions difficiles à tester. Le dialogue avec la science politique anglo-saxonne, plus quantitative, reste à approfondir.",
+   "notions": [
+    "Raisonnement multiscalaire",
+    "Géopolitique interne",
+    "Diatope",
+    "Représentation"
+   ],
+   "sources": [
+    "Lacoste Y., La géographie, ça sert, d’abord, à faire la guerre, Paris, Maspero, 1976.",
+    "Hérodote, n° 1, 1976.",
+    "Foucher M., Fronts et frontières. Un tour du monde géopolitique, Paris, Fayard, 1988."
+   ]
+  },
+  {
+   "n": 4,
+   "slug": "04-la-puissance-hard-soft-et-smart",
+   "theme": 1,
+   "title": "La puissance : hard, soft et smart power",
+   "essentiel": "La puissance est la capacité d’obtenir d’autrui ce qu’il n’aurait pas fait spontanément. Elle repose sur des ressources, mais surtout sur l’art de les convertir en influence.",
+   "reperes": [
+    {
+     "date": "1990",
+     "texte": "Joseph Nye forge la notion de soft power",
+     "note": 1
+    },
+    {
+     "date": "2017",
+     "texte": "Apparition de la notion de sharp power",
+     "note": 2
+    },
+    {
+     "date": "2024",
+     "texte": "Dépenses militaires mondiales : 2 718 Md$",
+     "note": 3
+    }
+   ],
+   "analyse": [
+    "Le hard power contraint ou achète : armée, sanctions, aide conditionnelle. Le soft power séduit : culture, valeurs, prestige des universités, crédibilité des institutions [1]. Le smart power désigne la combinaison raisonnée des deux. Plus récemment, le sharp power décrit les stratégies qui manipulent l’espace informationnel d’un adversaire plutôt que de le convaincre [2].",
+    "Le retour de la guerre en Europe, puis l’envolée des budgets militaires, ont redonné au hard power une centralité que la fin de la guerre froide semblait avoir effacée [3]."
+   ],
+   "critique": "La puissance est relationnelle et contextuelle. En 2026, l’Iran, militairement surclassé, a démontré qu’un État pouvait exercer une puissance de nuisance considérable en perturbant le trafic du détroit d’Ormuz [4]. Mesurer la puissance par les seules ressources conduit donc à de lourdes erreurs d’appréciation.",
+   "notions": [
+    "Hard power",
+    "Soft power",
+    "Smart power",
+    "Sharp power",
+    "Puissance de nuisance"
+   ],
+   "sources": [
+    "Nye J. S., Bound to Lead, New York, Basic Books, 1990 ; Soft Power, New York, PublicAffairs, 2004.",
+    "Walker C., Ludwig J., « The Meaning of Sharp Power », Foreign Affairs, 16 novembre 2017.",
+    "SIPRI, Trends in World Military Expenditure, 2024, Fact Sheet, avril 2025.",
+    "Ifri, RAMSES 2027, chapitre sur les économies du Golfe face à la crise iranienne, 2026."
+   ]
+  },
+  {
+   "n": 5,
+   "slug": "05-frontieres-et-territoires",
+   "theme": 1,
+   "title": "Frontières et territoires",
+   "essentiel": "La frontière est à la fois une ligne de souveraineté, une interface d’échanges et un marqueur d’identité. Loin de disparaître avec la mondialisation, elle se durcit et se multiplie.",
+   "reperes": [
+    {
+     "date": "1845",
+     "texte": "Traité de Lalla Maghnia : la frontière maroco-algérienne reste indéfinie au sud",
+     "note": 1
+    },
+    {
+     "date": "1884-1885",
+     "texte": "Conférence de Berlin",
+     "note": 2
+    },
+    {
+     "date": "1964",
+     "texte": "L’OUA consacre le respect des frontières héritées de la colonisation",
+     "note": 3
+    }
+   ],
+   "analyse": [
+    "Contrairement à une idée reçue, la conférence de Berlin n’a pas tracé les frontières africaines : elle a fixé les règles d’occupation qui ont permis aux puissances européennes de les dessiner ensuite [2]. À l’indépendance, l’Organisation de l’unité africaine choisit l’intangibilité de ces tracés pour éviter une cascade de guerres [3].",
+    "Ce principe, dit de l’uti possidetis, entre en tension avec les droits historiques revendiqués par certains États. Le traité de Lalla Maghnia, qui laissait non délimité l’espace saharien au sud de la ligne convenue en 1845, illustre ce legs colonial resté conflictuel [1]."
+   ],
+   "critique": "Depuis 1989, murs et barrières se sont multipliés, souvent pour filtrer les migrations [4]. La frontière contemporaine est moins une ligne qu’un dispositif : visas, biométrie, contrôles délocalisés dans les pays de transit.",
+   "notions": [
+    "Uti possidetis",
+    "Intangibilité",
+    "Dyade",
+    "Frontière-dispositif"
+   ],
+   "sources": [
+    "Traité de Lalla Maghnia entre le Maroc et la France, 18 mars 1845.",
+    "Acte général de la conférence de Berlin, 26 février 1885.",
+    "OUA, Résolution AHG/Res. 16 (I), Le Caire, juillet 1964.",
+    "Foucher M., L’Obsession des frontières, Paris, Perrin, 2007."
+   ]
+  },
+  {
+   "n": 6,
+   "slug": "06-le-realisme",
+   "theme": 2,
+   "title": "Le réalisme : l’anarchie et l’équilibre des puissances",
+   "essentiel": "Pour les réalistes, le système international est anarchique : aucune autorité ne s’impose aux États, qui cherchent avant tout leur survie et pensent leurs intérêts en termes de puissance.",
+   "reperes": [
+    {
+     "date": "1948",
+     "texte": "Morgenthau, Politics Among Nations",
+     "note": 1
+    },
+    {
+     "date": "1979",
+     "texte": "Waltz, Theory of International Politics",
+     "note": 2
+    },
+    {
+     "date": "2001",
+     "texte": "Mearsheimer, The Tragedy of Great Power Politics",
+     "note": 3
+    }
+   ],
+   "analyse": [
+    "Le réalisme classique, de Thucydide à Hans Morgenthau, enracine la rivalité dans la nature humaine et dans la prudence de l’homme d’État [1]. Kenneth Waltz la déplace vers la structure du système : la répartition des capacités entre puissances, plus que leurs intentions, explique leurs comportements [2].",
+    "Le courant se divise ensuite. Les réalistes défensifs pensent que les États se contentent de sécurité ; les réalistes offensifs, autour de John Mearsheimer, qu’ils maximisent leur puissance jusqu’à l’hégémonie régionale [3]."
+   ],
+   "critique": "Le réalisme explique bien la permanence des rivalités et la logique des alliances. Il éclaire moins le rôle des idéologies, des institutions et des sociétés. Sa lecture de la guerre en Ukraine, qui insiste sur l’élargissement de l’OTAN, reste très discutée [4].",
+   "notions": [
+    "Anarchie",
+    "Équilibre des puissances",
+    "Dilemme de sécurité",
+    "Polarité"
+   ],
+   "sources": [
+    "Morgenthau H., Politics Among Nations, New York, Knopf, 1948.",
+    "Waltz K., Theory of International Politics, Reading, Addison-Wesley, 1979.",
+    "Mearsheimer J., The Tragedy of Great Power Politics, New York, Norton, 2001.",
+    "Mearsheimer J., « Why the Ukraine Crisis Is the West’s Fault », Foreign Affairs, vol. 93, n° 5, 2014."
+   ]
+  },
+  {
+   "n": 7,
+   "slug": "07-le-liberalisme-institutions-et-interdependance",
+   "theme": 2,
+   "title": "Le libéralisme : institutions et interdépendance",
+   "essentiel": "Les libéraux ne nient pas l’anarchie, mais estiment que le commerce, les institutions et la démocratie peuvent en atténuer les effets et rendre la coopération durable.",
+   "reperes": [
+    {
+     "date": "1795",
+     "texte": "Kant, Vers la paix perpétuelle",
+     "note": 1
+    },
+    {
+     "date": "1977",
+     "texte": "Keohane et Nye, Power and Interdependence",
+     "note": 2
+    },
+    {
+     "date": "1984",
+     "texte": "Keohane, After Hegemony",
+     "note": 3
+    }
+   ],
+   "analyse": [
+    "L’héritage kantien nourrit la thèse de la « paix démocratique » : les démocraties ne se font pratiquement pas la guerre entre elles [4]. Robert Keohane et Joseph Nye décrivent une « interdépendance complexe » où la force militaire perd de son utilité dans les relations entre économies imbriquées [2].",
+    "Les institutions internationales réduisent l’incertitude, abaissent les coûts de transaction et allongent l’horizon des acteurs. Elles peuvent survivre au déclin de la puissance qui les a créées [3]."
+   ],
+   "critique": "La guerre russe en Ukraine a ruiné l’idée que l’interdépendance gazière suffirait à protéger l’Europe. Pire : les réseaux d’échanges peuvent devenir des armes, ce que la littérature appelle l’« interdépendance militarisée » [5].",
+   "notions": [
+    "Paix démocratique",
+    "Interdépendance complexe",
+    "Régime international",
+    "Coopération"
+   ],
+   "sources": [
+    "Kant E., Zum ewigen Frieden, Königsberg, 1795.",
+    "Keohane R., Nye J., Power and Interdependence, Boston, Little, Brown, 1977.",
+    "Keohane R., After Hegemony, Princeton, Princeton University Press, 1984.",
+    "Doyle M., « Kant, Liberal Legacies, and Foreign Affairs », Philosophy & Public Affairs, vol. 12, n° 3, 1983.",
+    "Farrell H., Newman A., « Weaponized Interdependence », International Security, vol. 44, n° 1, 2019."
+   ]
+  },
+  {
+   "n": 8,
+   "slug": "08-le-constructivisme-identites-normes-et-representations",
+   "theme": 2,
+   "title": "Le constructivisme : identités, normes et représentations",
+   "essentiel": "Pour les constructivistes, les intérêts des États ne sont pas donnés : ils naissent d’identités, de normes et d’interactions. L’anarchie elle-même est ce que les États en font.",
+   "reperes": [
+    {
+     "date": "1992",
+     "texte": "Wendt, « Anarchy Is What States Make of It »",
+     "note": 1
+    },
+    {
+     "date": "1996",
+     "texte": "Huntington, The Clash of Civilizations",
+     "note": 2
+    },
+    {
+     "date": "1999",
+     "texte": "Wendt, Social Theory of International Politics",
+     "note": 3
+    }
+   ],
+   "analyse": [
+    "Alexander Wendt l’illustre par un exemple devenu classique : quelques centaines d’ogives britanniques inquiètent moins Washington que quelques ogives nord-coréennes. La différence ne tient pas aux armes, mais à la relation d’amitié ou d’hostilité [1][3].",
+    "Cette approche rejoint l’attention de l’école française aux représentations. Elle explique pourquoi un récit — la « civilisation » assiégée chez Samuel Huntington, par exemple — peut devenir une grille de lecture qui façonne les politiques qu’elle prétend seulement décrire [2]."
+   ],
+   "critique": "Le constructivisme éclaire les ruptures (fin de la guerre froide, diffusion des normes) que le réalisme peine à anticiper. Il reste moins prédictif et parfois difficile à opérationnaliser.",
+   "notions": [
+    "Identité",
+    "Norme",
+    "Intersubjectivité",
+    "Socialisation"
+   ],
+   "sources": [
+    "Wendt A., « Anarchy Is What States Make of It », International Organization, vol. 46, n° 2, 1992.",
+    "Huntington S., The Clash of Civilizations and the Remaking of World Order, New York, Simon & Schuster, 1996.",
+    "Wendt A., Social Theory of International Politics, Cambridge, Cambridge University Press, 1999."
+   ]
+  },
+  {
+   "n": 9,
+   "slug": "09-westphalie-et-la-souverainete-des-etats",
+   "theme": 2,
+   "title": "Westphalie et la souveraineté des États",
+   "essentiel": "L’ordre international moderne repose sur l’État souverain, égal en droit aux autres et maître de son territoire. Ce modèle est fondateur, mais il a toujours connu des exceptions.",
+   "reperes": [
+    {
+     "date": "1648",
+     "texte": "Traités de Westphalie (Münster et Osnabrück)",
+     "note": 1
+    },
+    {
+     "date": "1945",
+     "texte": "Charte des Nations unies, article 2",
+     "note": 2
+    },
+    {
+     "date": "2005",
+     "texte": "Le Sommet mondial consacre la « responsabilité de protéger »",
+     "note": 3
+    }
+   ],
+   "analyse": [
+    "Les traités de 1648 mettent fin à la guerre de Trente Ans et deviennent le mythe fondateur du système interétatique. Les historiens rappellent pourtant qu’ils ne consacrent pas explicitement la souveraineté moderne [4]. La Charte de 1945 en fixe la version juridique : égalité souveraine, interdiction du recours à la force, non-ingérence [2].",
+    "La responsabilité de protéger, adoptée en 2005, ouvre une brèche : la souveraineté devient aussi une obligation envers sa population [3]. L’intervention en Libye en 2011, puis ses suites, ont rendu ce principe suspect aux yeux de nombreux États du Sud."
+   ],
+   "critique": "Stephen Krasner parlait d’« hypocrisie organisée » : la souveraineté est proclamée par tous et violée dès que les grandes puissances y trouvent intérêt [5]. L’opération américaine qui a capturé le président vénézuélien en janvier 2026 relance ce débat.",
+   "notions": [
+    "Souveraineté",
+    "Égalité souveraine",
+    "Non-ingérence",
+    "R2P"
+   ],
+   "sources": [
+    "Traités de Münster et d’Osnabrück, 24 octobre 1648.",
+    "Charte des Nations unies, San Francisco, 26 juin 1945, art. 2.",
+    "ONU, Document final du Sommet mondial, A/RES/60/1, 2005, § 138-139.",
+    "Osiander A., « Sovereignty, International Relations, and the Westphalian Myth », International Organization, vol. 55, n° 2, 2001.",
+    "Krasner S., Sovereignty: Organized Hypocrisy, Princeton, Princeton University Press, 1999."
+   ]
+  },
+  {
+   "n": 10,
+   "slug": "10-l-ordre-international-liberal-de-1945",
+   "theme": 2,
+   "title": "L’ordre international libéral de 1945 et sa crise",
+   "essentiel": "Bâti sous impulsion américaine après 1945, l’ordre libéral combine institutions multilatérales, libre-échange et alliances. Il est aujourd’hui contesté de l’extérieur et fragilisé de l’intérieur.",
+   "reperes": [
+    {
+     "date": "1944",
+     "texte": "Bretton Woods : FMI et Banque mondiale",
+     "note": 1
+    },
+    {
+     "date": "1995",
+     "texte": "Création de l’OMC",
+     "note": 2
+    },
+    {
+     "date": "2025",
+     "texte": "Washington engage son retrait de l’OMS et de l’accord de Paris (20 janv.)",
+     "note": 3
+    }
+   ],
+   "analyse": [
+    "Cet ordre repose sur un pari : la puissance dominante accepte des règles qui la lient, en échange de la loyauté de ses partenaires et de la stabilité du système [4]. Il a accompagné la reconstruction de l’Europe, la décolonisation et l’essor du commerce mondial.",
+    "Sa crise a plusieurs sources : montée de puissances qui ne s’y reconnaissent pas, guerres menées hors mandat onusien, et surtout, depuis 2025, la remise en cause de ses piliers par les États-Unis eux-mêmes [3]."
+   ],
+   "critique": "Le terme « libéral » est discuté. Vu du Sud, cet ordre fut aussi celui des doubles standards, de l’Irak en 2003 à la question palestinienne. Amitav Acharya préfère parler d’un monde « multiplexe », fait de plusieurs ordres superposés [5].",
+   "notions": [
+    "Hégémonie",
+    "Multilatéralisme",
+    "Ordre fondé sur des règles",
+    "Multiplexité"
+   ],
+   "sources": [
+    "Accords de Bretton Woods, juillet 1944.",
+    "Accord de Marrakech instituant l’OMC, 15 avril 1994 (en vigueur le 1er janvier 1995).",
+    "Maison-Blanche, décrets présidentiels du 20 janvier 2025 sur le retrait de l’OMS et de l’accord de Paris.",
+    "Ikenberry G. J., Liberal Leviathan, Princeton, Princeton University Press, 2011.",
+    "Acharya A., The End of American World Order, Cambridge, Polity, 2014."
+   ]
+  },
+  {
+   "n": 11,
+   "slug": "11-mers-et-oceans",
+   "theme": 3,
+   "title": "Mers et océans : la territorialisation du large",
+   "essentiel": "Les océans portent l’essentiel du commerce mondial et des câbles numériques. Le droit de la mer a transformé une partie du large en espaces de souveraineté, source de nouvelles rivalités.",
+   "reperes": [
+    {
+     "date": "1982",
+     "texte": "Convention de Montego Bay sur le droit de la mer",
+     "note": 1
+    },
+    {
+     "date": "2016",
+     "texte": "Sentence arbitrale Philippines c. Chine (12 juillet)",
+     "note": 2
+    },
+    {
+     "date": "2023",
+     "texte": "Adoption de l’accord BBNJ sur la haute mer",
+     "note": 3
+    }
+   ],
+   "analyse": [
+    "La convention de 1982 découpe les mers : 12 milles nautiques de mer territoriale, 200 milles de zone économique exclusive, plateau continental au-delà sous conditions [1]. Plus de 80 % du commerce mondial en volume voyage par mer [4].",
+    "En mer de Chine méridionale, Pékin revendique la quasi-totalité de l’espace par la « ligne en neuf traits ». Le tribunal arbitral constitué sous la convention a jugé cette revendication sans fondement juridique en 2016 ; la Chine a rejeté la sentence [2]."
+   ],
+   "critique": "Le droit de la mer progresse, avec l’accord sur la biodiversité en haute mer [3], mais son effectivité dépend de la puissance navale. La militarisation d’îlots artificiels montre qu’un fait accompli peut tenir lieu de titre.",
+   "notions": [
+    "ZEE",
+    "Mer territoriale",
+    "Liberté de navigation",
+    "Haute mer"
+   ],
+   "sources": [
+    "Convention des Nations unies sur le droit de la mer, Montego Bay, 10 décembre 1982.",
+    "Cour permanente d’arbitrage, affaire n° 2013-19, sentence du 12 juillet 2016.",
+    "Accord se rapportant à la CNUDM sur la biodiversité marine des zones ne relevant pas de la juridiction nationale (BBNJ), juin 2023.",
+    "CNUCED, Review of Maritime Transport, Genève, édition annuelle."
+   ]
+  },
+  {
+   "n": 12,
+   "slug": "12-detroits-et-passages-strategiques",
+   "theme": 3,
+   "title": "Détroits et passages stratégiques",
+   "essentiel": "Quelques couloirs maritimes étroits concentrent une part démesurée des flux mondiaux. Celui qui peut les fermer, même partiellement, détient un levier de pression planétaire.",
+   "reperes": [
+    {
+     "date": "T4 2025",
+     "texte": "20,7 Mb/j de pétrole transitent par Ormuz",
+     "note": 1
+    },
+    {
+     "date": "T1 2026",
+     "texte": "14,6 Mb/j après le déclenchement de la guerre",
+     "note": 1
+    },
+    {
+     "date": "fév.-juil. 2026",
+     "texte": "46 attaques contre la navigation, 14 marins tués",
+     "note": 2
+    },
+    {
+     "date": "2024",
+     "texte": "Tanger Med dépasse 10 millions d’EVP",
+     "note": 3
+    }
+   ],
+   "analyse": [
+    "Ormuz, Bab el-Mandeb, Suez, Malacca, Panama, le Bosphore et Gibraltar forment la charpente du commerce mondial. Leur vulnérabilité est apparue en mer Rouge en 2023-2024, puis, à une tout autre échelle, en 2026.",
+    "Après l’offensive israélo-américaine du 28 février 2026, l’Iran a perturbé le trafic à Ormuz : les flux pétroliers ont chuté d’environ un tiers en un trimestre [1] et l’Organisation maritime internationale a recensé des dizaines d’attaques [2]. Le détroit est devenu un instrument explicite de coercition."
+   ],
+   "critique": "Le contrôle d’un passage vaut parfois plus qu’une armée. Gibraltar en offre une version pacifique : en faisant de Tanger Med l’un des premiers ports de Méditerranée, le Maroc a transformé une position géographique en rente logistique [3].",
+   "notions": [
+    "Chokepoint",
+    "Dilemme de Malacca",
+    "Routes alternatives",
+    "Liberté de navigation"
+   ],
+   "sources": [
+    "U.S. Energy Information Administration, Short-Term Energy Outlook, juillet 2026 (données reprises par l’AFP).",
+    "Organisation maritime internationale, bilan communiqué en juillet 2026 (AFP, Connaissance des énergies).",
+    "Tanger Med Port Authority, rapport d’activité 2024."
+   ]
+  },
+  {
+   "n": 13,
+   "slug": "13-l-arctique-nouvelle-frontiere",
+   "theme": 3,
+   "title": "L’Arctique, nouvelle frontière",
+   "essentiel": "Le réchauffement ouvre l’Arctique aux routes maritimes et à l’exploitation des ressources. Longtemps espace de coopération, il redevient une zone de rivalité militaire.",
+   "reperes": [
+    {
+     "date": "1996",
+     "texte": "Déclaration d’Ottawa : création du Conseil de l’Arctique",
+     "note": 1
+    },
+    {
+     "date": "2018",
+     "texte": "La Chine se déclare « État proche de l’Arctique »",
+     "note": 2
+    },
+    {
+     "date": "2022",
+     "texte": "Le Conseil suspend sa coopération avec la Russie",
+     "note": 3
+    }
+   ],
+   "analyse": [
+    "L’Arctique se réchauffe près de quatre fois plus vite que la moyenne mondiale [4]. La route maritime du Nord, le long des côtes russes, raccourcit sensiblement le trajet entre l’Asie et l’Europe, mais reste saisonnière et coûteuse.",
+    "La Russie y concentre une part majeure de sa flotte sous-marine nucléaire. La Chine, sans territoire arctique, s’invite par la science et les investissements [2]. Le Groenland, convoité publiquement par Washington depuis 2025, est devenu un dossier transatlantique sensible."
+   ],
+   "critique": "Le scénario d’une « ruée vers l’Arctique » est souvent exagéré : les coûts d’exploitation demeurent très élevés. Le vrai enjeu est stratégique — surveillance, sous-marins, missiles — et climatique.",
+   "notions": [
+    "Route maritime du Nord",
+    "Conseil de l’Arctique",
+    "GIUK",
+    "Fonte des glaces"
+   ],
+   "sources": [
+    "Déclaration d’Ottawa, 19 septembre 1996.",
+    "Conseil des affaires d’État de la RPC, China’s Arctic Policy, livre blanc, janvier 2018.",
+    "Déclaration conjointe des sept États membres du Conseil de l’Arctique, 3 mars 2022.",
+    "Rantanen M. et al., « The Arctic has warmed nearly four times faster than the globe since 1979 », Communications Earth & Environment, vol. 3, 2022."
+   ]
+  },
+  {
+   "n": 14,
+   "slug": "14-l-espace-extra-atmospherique",
+   "theme": 3,
+   "title": "L’espace extra-atmosphérique",
+   "essentiel": "Satellites de communication, de navigation et de renseignement sont devenus indispensables à l’économie comme à la guerre. L’espace est désormais un champ de confrontation à part entière.",
+   "reperes": [
+    {
+     "date": "1957",
+     "texte": "Lancement de Spoutnik 1",
+     "note": 1
+    },
+    {
+     "date": "1967",
+     "texte": "Traité sur l’espace extra-atmosphérique",
+     "note": 2
+    },
+    {
+     "date": "2019",
+     "texte": "Création de la U.S. Space Force",
+     "note": 3
+    }
+   ],
+   "analyse": [
+    "Le traité de 1967 interdit l’appropriation nationale de l’espace et le placement d’armes nucléaires en orbite [2]. Il ne dit presque rien des armes antisatellites, testées par la Chine en 2007 puis par la Russie en 2021, ni des constellations privées.",
+    "La guerre en Ukraine a montré le poids d’un acteur privé : le réseau Starlink a servi aux communications militaires ukrainiennes, donnant à une entreprise une influence directe sur un théâtre d’opérations [4]."
+   ],
+   "critique": "La privatisation de l’espace brouille la distinction entre puissance publique et capacité industrielle. La saturation des orbites basses et les débris posent un problème de bien commun que le droit actuel ne règle pas.",
+   "notions": [
+    "Orbite basse",
+    "ASAT",
+    "New Space",
+    "Bien commun"
+   ],
+   "sources": [
+    "Agence TASS, communiqué du 4 octobre 1957.",
+    "Traité sur les principes régissant les activités des États en matière d’exploration et d’utilisation de l’espace extra-atmosphérique, 1967.",
+    "National Defense Authorization Act for FY2020, 20 décembre 2019.",
+    "Isaacson W., Elon Musk, New York, Simon & Schuster, 2023, chapitres consacrés à Starlink et à l’Ukraine."
+   ]
+  },
+  {
+   "n": 15,
+   "slug": "15-le-cyberespace-champ-de-conflictualite",
+   "theme": 3,
+   "title": "Le cyberespace, champ de conflictualité",
+   "essentiel": "Le cyberespace permet d’espionner, de saboter et d’influencer sous le seuil de la guerre ouverte. L’attribution difficile des attaques en fait un terrain privilégié des stratégies hybrides.",
+   "reperes": [
+    {
+     "date": "2010",
+     "texte": "Découverte de Stuxnet, sabotage du programme nucléaire iranien",
+     "note": 1
+    },
+    {
+     "date": "2017",
+     "texte": "NotPetya, la cyberattaque la plus coûteuse de l’histoire",
+     "note": 2
+    },
+    {
+     "date": "2017",
+     "texte": "Manuel de Tallinn 2.0",
+     "note": 3
+    }
+   ],
+   "analyse": [
+    "Stuxnet a montré qu’un code informatique pouvait détruire des équipements physiques. NotPetya, attribué au renseignement militaire russe, visait l’Ukraine mais a paralysé des multinationales dans le monde entier [2].",
+    "Le droit international s’applique au cyberespace, mais son interprétation reste disputée. Le Manuel de Tallinn, rédigé par des experts, propose une lecture que de nombreux États n’ont pas endossée [3]."
+   ],
+   "critique": "Thomas Rid a soutenu que la « cyberguerre » au sens strict n’aurait pas lieu : le numérique sert surtout l’espionnage, le sabotage et la subversion [4]. La guerre en Ukraine lui donne en partie raison : le cyber a accompagné les combats sans les remplacer.",
+   "notions": [
+    "Attribution",
+    "Zone grise",
+    "Souveraineté numérique",
+    "Infrastructures critiques"
+   ],
+   "sources": [
+    "Zetter K., Countdown to Zero Day, New York, Crown, 2014.",
+    "Greenberg A., Sandworm, New York, Doubleday, 2019.",
+    "Schmitt M. (dir.), Tallinn Manual 2.0 on the International Law Applicable to Cyber Operations, Cambridge University Press, 2017.",
+    "Rid T., Cyber War Will Not Take Place, Londres, Hurst, 2013."
+   ]
+  },
+  {
+   "n": 16,
+   "slug": "16-eau-minerais-et-ressources-critiques",
+   "theme": 3,
+   "title": "Eau, minerais et ressources critiques",
+   "essentiel": "La transition énergétique et le stress hydrique déplacent les rivalités vers de nouvelles ressources : fleuves partagés, terres rares, lithium, phosphates.",
+   "reperes": [
+    {
+     "date": "1960",
+     "texte": "Traité des eaux de l’Indus",
+     "note": 1
+    },
+    {
+     "date": "2025",
+     "texte": "L’Inde suspend l’application du traité (avril)",
+     "note": 2
+    },
+    {
+     "date": "2025",
+     "texte": "Inauguration du Grand barrage de la Renaissance (Éthiopie)",
+     "note": 3
+    },
+    {
+     "date": "≈ 70 %",
+     "texte": "Part du Maroc dans les réserves mondiales de phosphate",
+     "note": 4
+    }
+   ],
+   "analyse": [
+    "Les fleuves transfrontaliers deviennent des instruments de pression. Après l’attentat de Pahalgam, New Delhi a suspendu le traité de l’Indus, pilier de la relation indo-pakistanaise depuis 1960 [2]. Sur le Nil, le barrage éthiopien oppose Addis-Abeba au Caire [3].",
+    "Côté minerais, la Chine domine très largement le raffinage des terres rares et de plusieurs métaux de la transition [5]. Le Maroc détient environ 70 % des réserves mondiales de phosphate, ressource vitale pour la sécurité alimentaire [4]."
+   ],
+   "critique": "La « guerre de l’eau » annoncée depuis trente ans reste rare sous forme de conflit armé ; la coopération domine. Mais la combinaison du climat, de la démographie et de l’irrigation rend ces équilibres plus fragiles.",
+   "notions": [
+    "Hydro-hégémonie",
+    "Minerais critiques",
+    "Sécurité alimentaire",
+    "Stress hydrique"
+   ],
+   "sources": [
+    "Traité des eaux de l’Indus, Karachi, 19 septembre 1960.",
+    "Ministère des Affaires étrangères de l’Inde, communiqué du 23 avril 2025.",
+    "Gouvernement éthiopien, cérémonie d’inauguration du GERD, septembre 2025.",
+    "U.S. Geological Survey, Mineral Commodity Summaries 2025, « Phosphate Rock ».",
+    "AIE, Global Critical Minerals Outlook 2024."
+   ]
+  },
+  {
+   "n": 17,
+   "slug": "17-les-etats-unis",
+   "theme": 4,
+   "title": "Les États-Unis : une hégémonie qui change de méthode",
+   "essentiel": "Première puissance militaire, financière et technologique, les États-Unis restent sans équivalent. Mais ils exercent désormais leur puissance de façon plus transactionnelle, au risque d’éroder les alliances qui la démultipliaient.",
+   "reperes": [
+    {
+     "date": "2024",
+     "texte": "997 Md$ de dépenses militaires, 37 % du total mondial",
+     "note": 1
+    },
+    {
+     "date": "2 avril 2025",
+     "texte": "Droits de douane « réciproques » généralisés",
+     "note": 2
+    },
+    {
+     "date": "3 janv. 2026",
+     "texte": "Capture de Nicolás Maduro par les forces américaines",
+     "note": 3
+    },
+    {
+     "date": "28 févr. 2026",
+     "texte": "Offensive israélo-américaine contre l’Iran",
+     "note": 4
+    }
+   ],
+   "analyse": [
+    "Les atouts américains sont cumulatifs : budget militaire supérieur à celui des neuf pays suivants réunis, dollar au cœur du système financier, universités et géants du numérique, réseau d’alliances mondial [1].",
+    "Depuis 2025, Washington mobilise ces atouts selon une logique de rapport de force : tarifs douaniers comme outil de négociation [2], retour assumé à une sphère d’influence hémisphérique avec l’opération au Venezuela [3], recours direct à la force au Moyen-Orient [4]."
+   ],
+   "critique": "Le débat oppose les tenants du déclin relatif, qui soulignent la montée chinoise et la polarisation interne, et ceux qui jugent l’avance américaine durable [5]. La question décisive n’est peut-être pas la puissance brute, mais la confiance des alliés.",
+   "notions": [
+    "Hégémonie",
+    "America First",
+    "Sphère d’influence",
+    "Privilège du dollar"
+   ],
+   "sources": [
+    "SIPRI, Trends in World Military Expenditure, 2024, avril 2025.",
+    "Maison-Blanche, Executive Order 14257, 2 avril 2025.",
+    "Congressional Research Service, Venezuela’s Post-Maduro Political Transition and U.S. Policy, R49186, 24 novembre 2026.",
+    "Ifri, RAMSES 2027, 2026 ; AFP, dépêches de mars 2026.",
+    "Beckley M., Unrivaled: Why America Will Remain the World’s Sole Superpower, Ithaca, Cornell University Press, 2018."
+   ]
+  },
+  {
+   "n": 18,
+   "slug": "18-la-chine",
+   "theme": 4,
+   "title": "La Chine : la puissance qui veut réécrire les règles",
+   "essentiel": "Devenue l’atelier du monde puis une puissance technologique et navale, la Chine ne cherche pas seulement sa place dans l’ordre existant : elle propose ses propres normes et institutions.",
+   "reperes": [
+    {
+     "date": "1978",
+     "texte": "Lancement des réformes de Deng Xiaoping",
+     "note": 1
+    },
+    {
+     "date": "sept. 2013",
+     "texte": "Annonce des « nouvelles routes de la soie » à Astana",
+     "note": 2
+    },
+    {
+     "date": "2022",
+     "texte": "Première baisse de la population depuis 1961",
+     "note": 3
+    },
+    {
+     "date": "2049",
+     "texte": "Objectif du centenaire de la République populaire",
+     "note": 1
+    }
+   ],
+   "analyse": [
+    "En quatre décennies, la Chine est devenue la première puissance manufacturière, le premier partenaire commercial de la plupart des pays du Sud et la première flotte de guerre en nombre de navires. Les nouvelles routes de la soie ont étendu son influence par les infrastructures et le crédit [2].",
+    "Pékin conteste désormais la hiérarchie des normes : initiatives mondiales pour le développement et la sécurité, monnaie, standards technologiques. La question de Taïwan reste le test central de ses ambitions."
+   ],
+   "critique": "La Chine a-t-elle déjà atteint son pic ? Vieillissement accéléré [3], endettement local et tensions technologiques plaident pour un essoufflement ; d’autres analystes estiment qu’un pic de puissance peut rendre un État plus risqué, et non plus prudent [4].",
+   "notions": [
+    "Routes de la soie",
+    "Rêve chinois",
+    "Fusion civilo-militaire",
+    "Révisionnisme"
+   ],
+   "sources": [
+    "Parti communiste chinois, rapport au XXe Congrès, octobre 2022.",
+    "Xi Jinping, discours à l’université Nazarbaïev, Astana, 7 septembre 2013.",
+    "Bureau national des statistiques de Chine, communiqué du 17 janvier 2023.",
+    "Brands H., Beckley M., Danger Zone. The Coming Conflict with China, New York, Norton, 2022."
+   ]
+  },
+  {
+   "n": 19,
+   "slug": "19-la-russie-la-puissance-par-la-force",
+   "theme": 4,
+   "title": "La Russie : la puissance par la force",
+   "essentiel": "Héritière d’un empire, la Russie compense une économie moyenne par l’arme nucléaire, l’énergie et le recours à la force. La guerre en Ukraine l’a engagée dans une confrontation durable avec l’Europe.",
+   "reperes": [
+    {
+     "date": "2008",
+     "texte": "Guerre contre la Géorgie",
+     "note": 1
+    },
+    {
+     "date": "2014",
+     "texte": "Annexion de la Crimée",
+     "note": 2
+    },
+    {
+     "date": "24 févr. 2022",
+     "texte": "Invasion à grande échelle de l’Ukraine",
+     "note": 2
+    },
+    {
+     "date": "janv. 2025",
+     "texte": "≈ 5 459 ogives nucléaires, premier arsenal mondial",
+     "note": 3
+    }
+   ],
+   "analyse": [
+    "La politique étrangère russe vise à restaurer une sphère d’influence sur l’espace post-soviétique et un statut de grande puissance [1]. Elle s’appuie sur le plus grand arsenal nucléaire, sur les hydrocarbures et sur un siège permanent au Conseil de sécurité.",
+    "Coupée des marchés européens, Moscou s’est tournée vers la Chine, l’Inde et le Golfe, et a étendu sa présence en Afrique par des sociétés militaires privées puis par l’Africa Corps. Son veto sur le Sahara, le 30 octobre 2026, a rappelé qu’elle sait peser bien au-delà de son voisinage [4]."
+   ],
+   "critique": "L’économie de guerre soutient la croissance à court terme mais accroît la dépendance envers Pékin. La Russie peut-elle rester une grande puissance en devenant le partenaire cadet de la Chine ?",
+   "notions": [
+    "Étranger proche",
+    "Économie de guerre",
+    "Dissuasion",
+    "Pivot vers l’Asie"
+   ],
+   "sources": [
+    "Mankoff J., Russian Foreign Policy: The Return of Great Power Politics, Lanham, Rowman & Littlefield, 2e éd., 2012.",
+    "Assemblée générale des Nations unies, résolutions 68/262 (2014) et ES-11/1 (2022).",
+    "SIPRI Yearbook 2025, chapitre « World nuclear forces ».",
+    "TelQuel, « Sahara : double veto au Conseil de sécurité », 30 octobre 2026."
+   ]
+  },
+  {
+   "n": 20,
+   "slug": "20-l-union-europeenne-puissance-normative",
+   "theme": 4,
+   "title": "L’Union européenne : puissance normative en quête de force",
+   "essentiel": "Premier marché intégré du monde, l’Union européenne façonne les normes mondiales. La guerre en Ukraine l’oblige à se penser aussi comme une puissance de défense.",
+   "reperes": [
+    {
+     "date": "1957",
+     "texte": "Traités de Rome",
+     "note": 1
+    },
+    {
+     "date": "31 janv. 2020",
+     "texte": "Sortie effective du Royaume-Uni",
+     "note": 2
+    },
+    {
+     "date": "mars 2022",
+     "texte": "Boussole stratégique",
+     "note": 3
+    },
+    {
+     "date": "déc. 2025",
+     "texte": "Emprunt commun de 90 Md€ pour l’Ukraine sur deux ans",
+     "note": 4
+    }
+   ],
+   "analyse": [
+    "L’« effet Bruxelles » désigne la capacité de l’Union à imposer ses règles au monde par la taille de son marché : protection des données, concurrence, intelligence artificielle [5].",
+    "Sa faiblesse est stratégique : dépendance à la protection américaine, divisions sur la Russie, base industrielle de défense fragmentée. Depuis 2022, l’Union a financé des armes pour un pays en guerre, rompu avec le gaz russe et lancé un vaste plan de réarmement [3][4]."
+   ],
+   "critique": "L’Europe peut-elle devenir une puissance sans devenir un État ? La règle de l’unanimité en politique étrangère, et la diversité des perceptions de la menace entre l’Est et le Sud, freinent toujours la décision.",
+   "notions": [
+    "Effet Bruxelles",
+    "Autonomie stratégique",
+    "Puissance normative",
+    "Élargissement"
+   ],
+   "sources": [
+    "Traités instituant la CEE et l’Euratom, Rome, 25 mars 1957.",
+    "Accord de retrait du Royaume-Uni, JO de l’UE, 31 janvier 2020.",
+    "Conseil de l’UE, Une boussole stratégique en matière de sécurité et de défense, 21 mars 2022.",
+    "Le Temps, suivi de la guerre en Ukraine, semaine du 15 décembre 2025.",
+    "Bradford A., The Brussels Effect, Oxford, Oxford University Press, 2020."
+   ]
+  },
+  {
+   "n": 21,
+   "slug": "21-l-inde-l-autonomie-strategique",
+   "theme": 4,
+   "title": "L’Inde : l’autonomie stratégique comme doctrine",
+   "essentiel": "Pays le plus peuplé du monde depuis 2023, l’Inde refuse de choisir un camp. Elle coopère avec Washington contre Pékin tout en achetant du pétrole russe et en siégeant dans les BRICS.",
+   "reperes": [
+    {
+     "date": "2023",
+     "texte": "L’Inde dépasse la Chine en population",
+     "note": 1
+    },
+    {
+     "date": "2017",
+     "texte": "Relance du Quad avec les États-Unis, le Japon et l’Australie",
+     "note": 2
+    },
+    {
+     "date": "mai 2025",
+     "texte": "Opération Sindoor contre le Pakistan",
+     "note": 3
+    },
+    {
+     "date": "août 2025",
+     "texte": "Washington porte ses droits de douane sur l’Inde à 50 %",
+     "note": 4
+    }
+   ],
+   "analyse": [
+    "New Delhi pratique le « multi-alignement » théorisé par son ministre des Affaires étrangères : maximiser ses options en multipliant les partenariats sans alliance contraignante [5].",
+    "Sa croissance, sa démographie jeune et son industrie numérique en font un pôle majeur du XXIe siècle. Ses fragilités demeurent : emploi des jeunes, infrastructures, tensions confessionnelles, frontière disputée avec la Chine."
+   ],
+   "critique": "Le multi-alignement a un coût : la pénalité tarifaire américaine liée aux achats de pétrole russe a montré qu’aucune autonomie n’est gratuite [4].",
+   "notions": [
+    "Multi-alignement",
+    "Quad",
+    "Sud global",
+    "Voisinage d’abord"
+   ],
+   "sources": [
+    "ONU DESA, World Population Prospects 2024.",
+    "Ministère des Affaires étrangères de l’Inde, réunion du Quad, Manille, 12 novembre 2017.",
+    "Gouvernement de l’Inde, communiqués des 7-10 mai 2025.",
+    "Maison-Blanche, Executive Order du 6 août 2025.",
+    "Jaishankar S., The India Way, New Delhi, HarperCollins, 2020."
+   ]
+  },
+  {
+   "n": 22,
+   "slug": "22-le-japon-et-l-indo-pacifique",
+   "theme": 4,
+   "title": "Le Japon et l’Indo-Pacifique",
+   "essentiel": "Le Japon a inventé le concept d’Indo-Pacifique libre et ouvert, désormais repris par ses partenaires. Face à la Chine, il rompt avec des décennies de retenue militaire.",
+   "reperes": [
+    {
+     "date": "août 2007",
+     "texte": "Shinzo Abe : discours sur la « confluence des deux mers »",
+     "note": 1
+    },
+    {
+     "date": "août 2016",
+     "texte": "Lancement de la stratégie pour un Indo-Pacifique libre et ouvert",
+     "note": 1
+    },
+    {
+     "date": "déc. 2022",
+     "texte": "Objectif de 2 % du PIB pour la défense en 2027",
+     "note": 2
+    },
+    {
+     "date": "sept. 2021",
+     "texte": "Pacte AUKUS",
+     "note": 3
+    }
+   ],
+   "analyse": [
+    "L’Indo-Pacifique relie deux océans en un seul espace stratégique, où transitent l’essentiel des échanges asiatiques. Le concept dilue la centralité chinoise dans un ensemble plus vaste incluant l’Inde [1].",
+    "La stratégie de sécurité nationale de 2022 autorise des capacités de contre-frappe et engage le doublement de l’effort de défense [2]. En novembre 2025, des propos de la Première ministre Sanae Takaichi sur Taïwan ont déclenché une crise diplomatique avec Pékin."
+   ],
+   "critique": "Le Japon reste contraint par sa démographie déclinante et par sa constitution pacifiste. Son pari repose sur un maillage d’alliances plutôt que sur une puissance autonome.",
+   "notions": [
+    "Indo-Pacifique",
+    "Contre-frappe",
+    "Maillage d’alliances",
+    "AUKUS"
+   ],
+   "sources": [
+    "Ministère japonais des Affaires étrangères, discours de S. Abe au Parlement indien, 22 août 2007 ; TICAD VI, Nairobi, août 2016.",
+    "Gouvernement du Japon, National Security Strategy, 16 décembre 2022.",
+    "Déclaration conjointe AUKUS, 15 septembre 2021."
+   ]
+  },
+  {
+   "n": 23,
+   "slug": "23-les-puissances-moyennes-et-pivots",
+   "theme": 4,
+   "title": "Les puissances moyennes et pivots",
+   "essentiel": "Turquie, Arabie saoudite, Émirats, Qatar, Brésil, Indonésie : ces États tirent parti de la rivalité entre grands pour maximiser leur marge de manœuvre et devenir médiateurs.",
+   "reperes": [
+    {
+     "date": "1993",
+     "texte": "Théorisation des « puissances moyennes »",
+     "note": 1
+    },
+    {
+     "date": "sept. 2025",
+     "texte": "Pacte de défense mutuelle Arabie saoudite–Pakistan",
+     "note": 2
+    },
+    {
+     "date": "nov. 2026",
+     "texte": "Pourparlers russo-ukrainiens à Abou Dhabi",
+     "note": 3
+    }
+   ],
+   "analyse": [
+    "Ces puissances combinent ancrage régional, ressources (énergie, démographie, finance) et refus de l’alignement exclusif. Le Qatar et les Émirats sont devenus des lieux de médiation incontournables, de Gaza à l’Ukraine [3].",
+    "L’Arabie saoudite diversifie ses garanties de sécurité, comme l’a montré son pacte avec le Pakistan [2]. La Turquie, membre de l’OTAN, entretient des relations étroites avec Moscou et s’impose en Afrique et dans le Caucase."
+   ],
+   "critique": "Leur influence dépend de la rivalité des grands : un apaisement sino-américain réduirait leur valeur de pivot. Leur multiplication rend cependant le monde moins prévisible.",
+   "notions": [
+    "Puissance moyenne",
+    "État pivot",
+    "Médiation",
+    "Hedging"
+   ],
+   "sources": [
+    "Cooper A., Higgott R., Nossal K., Relocating Middle Powers, Vancouver, UBC Press, 1993.",
+    "Agence de presse saoudienne, communiqué du 17 septembre 2025.",
+    "Le360 (AFP), « Reprise des pourparlers entre Kiev et Moscou à Abou Dhabi », 10 novembre 2026."
+   ]
+  },
+  {
+   "n": 24,
+   "slug": "24-la-guerre-en-ukraine",
+   "theme": 5,
+   "title": "La guerre en Ukraine",
+   "essentiel": "Commencée en 2014 et généralisée en 2022, la guerre en Ukraine est le plus grand conflit interétatique en Europe depuis 1945. À la fin de 2026, aucune paix n’est signée.",
+   "reperes": [
+    {
+     "date": "2014",
+     "texte": "Annexion de la Crimée, guerre dans le Donbass",
+     "note": 1
+    },
+    {
+     "date": "24 févr. 2022",
+     "texte": "Invasion à grande échelle",
+     "note": 1
+    },
+    {
+     "date": "déc. 2025",
+     "texte": "L’UE finance l’Ukraine pour deux ans (90 Md€)",
+     "note": 2
+    },
+    {
+     "date": "10-11 nov. 2026",
+     "texte": "Pourparlers d’Abou Dhabi sans accord",
+     "note": 3
+    }
+   ],
+   "analyse": [
+    "Après l’échec de l’offensive éclair sur Kyiv, la guerre est devenue un conflit d’attrition, transformé par les drones. La Russie occupe environ un cinquième du territoire ukrainien.",
+    "Les négociations relancées sous médiation américaine butent sur deux points : le sort des territoires, notamment la partie du Donbass encore tenue par Kyiv, et les garanties de sécurité après la guerre [3]. Le 5 décembre 2026, Européens et OTAN ont appelé Moscou à reprendre rapidement les discussions [4]."
+   ],
+   "critique": "Un cessez-le-feu sur la ligne de front figerait-il un conflit ou ouvrirait-il une paix ? Tout dépend des garanties : sans elles, l’expérience des accords de Minsk suggère une simple pause.",
+   "notions": [
+    "Guerre d’attrition",
+    "Garanties de sécurité",
+    "Conflit gelé",
+    "Coalition des volontaires"
+   ],
+   "sources": [
+    "Assemblée générale des Nations unies, résolutions 68/262 (27 mars 2014) et ES-11/1 (2 mars 2022).",
+    "Le Temps, suivi de la guerre en Ukraine, semaine du 15 décembre 2025.",
+    "Le360 (AFP), 10 novembre 2026.",
+    "La Nouvelle Tribune, « L’Europe et l’OTAN mettent la pression sur Poutine », décembre 2026."
+   ]
+  },
+  {
+   "n": 25,
+   "slug": "25-israel-palestine-et-la-guerre-de-gaza",
+   "theme": 5,
+   "title": "Israël-Palestine et la guerre de Gaza",
+   "essentiel": "Conflit territorial et national vieux d’un siècle, la question israélo-palestinienne a basculé dans une guerre dévastatrice après le 7 octobre 2023. Le cessez-le-feu reste fragile et la solution politique lointaine.",
+   "reperes": [
+    {
+     "date": "1993",
+     "texte": "Accords d’Oslo",
+     "note": 1
+    },
+    {
+     "date": "7 oct. 2023",
+     "texte": "Attaque du Hamas, puis guerre à Gaza",
+     "note": 2
+    },
+    {
+     "date": "17 nov. 2025",
+     "texte": "Résolution 2803 : Conseil de la paix et force de stabilisation",
+     "note": 3
+    },
+    {
+     "date": "29 nov. 2026",
+     "texte": "Israël autorise un déploiement pilote de cette force",
+     "note": 4
+    }
+   ],
+   "analyse": [
+    "Le cessez-le-feu d’octobre 2025, adossé au plan américain, prévoit une administration transitoire, une force internationale de stabilisation et le désarmement du Hamas [3]. Un an plus tard, la force commence à peine à se déployer ; Israël entend limiter son mandat au désarmement [4]. Des officiers marocains ont rejoint cette force en novembre 2026 [5].",
+    "Plusieurs États occidentaux, dont la France et le Royaume-Uni, ont reconnu l’État de Palestine en septembre 2025. Gaza reste en ruines, sa population en grande partie déplacée."
+   ],
+   "critique": "La solution à deux États est réaffirmée partout et reculée sur le terrain, par la colonisation en Cisjordanie comme par l’absence d’autorité palestinienne crédible. Le Maroc, qui préside le Comité Al-Qods, défend cette solution comme horizon.",
+   "notions": [
+    "Solution à deux États",
+    "Conseil de la paix",
+    "Colonisation",
+    "Reconnaissance"
+   ],
+   "sources": [
+    "Déclaration de principes sur des arrangements intérimaires d’autonomie, Washington, 13 septembre 1993.",
+    "ONU, rapports du Secrétaire général sur la situation au Moyen-Orient, 2023-2026.",
+    "Conseil de sécurité, résolution 2803 (2025).",
+    "AFP, « Israël approuve un déploiement pilote de la Force internationale », 30 novembre 2026.",
+    "Al Jazeera, « Israel clears stabilisation force to enter Gaza », 30 novembre 2026."
+   ]
+  },
+  {
+   "n": 26,
+   "slug": "26-taiwan-point-le-plus-dangereux",
+   "theme": 5,
+   "title": "Taïwan, point le plus dangereux du monde",
+   "essentiel": "Démocratie de 23 millions d’habitants et cœur mondial des semi-conducteurs avancés, Taïwan est revendiquée par Pékin. Une crise y engagerait directement les deux premières puissances.",
+   "reperes": [
+    {
+     "date": "1949",
+     "texte": "Repli du gouvernement nationaliste à Taïwan",
+     "note": 1
+    },
+    {
+     "date": "1979",
+     "texte": "Taiwan Relations Act",
+     "note": 2
+    },
+    {
+     "date": "août 2022",
+     "texte": "Manœuvres chinoises après la visite de Nancy Pelosi",
+     "note": 3
+    }
+   ],
+   "analyse": [
+    "Washington pratique l’« ambiguïté stratégique » : reconnaître une seule Chine sans dire s’il défendrait l’île, tout en lui fournissant des armes [2]. Pékin multiplie les manœuvres d’encerclement et les intrusions aériennes, stratégie de pression sous le seuil du conflit.",
+    "L’enjeu dépasse la question nationale chinoise : TSMC produit l’essentiel des puces les plus avancées du monde. Un blocus provoquerait un choc économique mondial."
+   ],
+   "critique": "Le risque principal n’est peut-être pas l’invasion, très coûteuse, mais la quarantaine ou le blocus progressif, plus difficile à qualifier et donc à contrer [4].",
+   "notions": [
+    "Ambiguïté stratégique",
+    "Une seule Chine",
+    "Zone grise",
+    "Bouclier de silicium"
+   ],
+   "sources": [
+    "Bush R., Uncharted Strait. The Future of China-Taiwan Relations, Washington, Brookings, 2013.",
+    "Taiwan Relations Act, Public Law 96-8, 10 avril 1979.",
+    "Ministère de la Défense de la RPC, communiqués d’août 2022.",
+    "CSIS, analyses sur les scénarios de quarantaine de Taïwan, 2024."
+   ]
+  },
+  {
+   "n": 27,
+   "slug": "27-la-peninsule-coreenne",
+   "theme": 5,
+   "title": "La péninsule coréenne",
+   "essentiel": "Divisée depuis 1945, la Corée reste techniquement en guerre. La Corée du Nord, puissance nucléaire de fait, s’est rapprochée de Moscou au point d’envoyer des troupes combattre en Russie.",
+   "reperes": [
+    {
+     "date": "27 juil. 1953",
+     "texte": "Armistice de Panmunjom",
+     "note": 1
+    },
+    {
+     "date": "2006",
+     "texte": "Premier essai nucléaire nord-coréen",
+     "note": 2
+    },
+    {
+     "date": "juin 2024",
+     "texte": "Traité de partenariat stratégique global Russie–Corée du Nord",
+     "note": 3
+    }
+   ],
+   "analyse": [
+    "Pyongyang a conduit six essais nucléaires entre 2006 et 2017 et dispose d’une cinquantaine d’ogives selon les estimations [2]. Sa doctrine fait de l’arme nucléaire la garantie de survie du régime.",
+    "Le traité de 2024 avec la Russie inclut une clause d’assistance mutuelle [3]. Des soldats nord-coréens ont combattu dans la région russe de Koursk, ce que Pyongyang a reconnu en 2025."
+   ],
+   "critique": "La dénucléarisation, objectif officiel de Washington et Séoul, paraît hors d’atteinte. Le débat se déplace vers la gestion d’une Corée du Nord nucléaire, et vers la tentation de l’arme atomique au Sud.",
+   "notions": [
+    "Armistice",
+    "Dénucléarisation",
+    "Dissuasion élargie",
+    "Axe des sanctionnés"
+   ],
+   "sources": [
+    "Accord d’armistice coréen, 27 juillet 1953.",
+    "SIPRI Yearbook 2025, chapitre « World nuclear forces ».",
+    "Agence KCNA, texte du traité, 20 juin 2024."
+   ]
+  },
+  {
+   "n": 28,
+   "slug": "28-le-sahel-laboratoire-des-ruptures",
+   "theme": 5,
+   "title": "Le Sahel, laboratoire des ruptures",
+   "essentiel": "Coups d’État, retrait des forces françaises, arrivée de partenaires russes, extension des groupes jihadistes : le Sahel central concentre les ruptures géopolitiques de l’Afrique contemporaine.",
+   "reperes": [
+    {
+     "date": "2013",
+     "texte": "Opération Serval au Mali",
+     "note": 1
+    },
+    {
+     "date": "nov. 2022",
+     "texte": "Fin de l’opération Barkhane",
+     "note": 1
+    },
+    {
+     "date": "16 sept. 2023",
+     "texte": "Charte du Liptako-Gourma : Alliance des États du Sahel",
+     "note": 2
+    },
+    {
+     "date": "janv. 2025",
+     "texte": "Sortie effective de la CEDEAO",
+     "note": 3
+    }
+   ],
+   "analyse": [
+    "Le Mali, le Burkina Faso et le Niger ont rompu avec Paris, puis avec la CEDEAO, pour former l’Alliance des États du Sahel [2][3]. Le soutien militaire russe n’a pas inversé la dynamique sécuritaire : le JNIM, affilié à al-Qaïda, a imposé en 2025 un blocus des carburants autour de Bamako, et l’alliance entre jihadistes et rebelles du nord durcit le conflit malien en 2026 [4].",
+    "L’initiative royale marocaine pour l’accès des États du Sahel à l’océan Atlantique, annoncée en novembre 2023, propose une réponse par le désenclavement et l’intégration économique [5]."
+   ],
+   "critique": "La crise sahélienne n’est pas d’abord militaire : elle tient à l’absence de l’État dans les périphéries, à la pression démographique et à la compétition pour la terre. Changer de partenaire extérieur ne règle aucune de ces causes.",
+   "notions": [
+    "AES",
+    "JNIM",
+    "Souverainisme",
+    "Désenclavement"
+   ],
+   "sources": [
+    "Ministère des Armées (France), dossiers Serval et Barkhane.",
+    "Charte du Liptako-Gourma, 16 septembre 2023.",
+    "CEDEAO, communiqué du 29 janvier 2025.",
+    "Africa Defense Forum, « L’alliance entre le GSIM et le FLA intensifie le conflit au Mali », 8 septembre 2026.",
+    "Discours royal à l’occasion du 48e anniversaire de la Marche verte, 6 novembre 2023."
+   ]
+  },
+  {
+   "n": 29,
+   "slug": "29-le-soudan-et-la-corne-de-l-afrique",
+   "theme": 5,
+   "title": "Le Soudan et la Corne de l’Afrique",
+   "essentiel": "Depuis avril 2023, la guerre entre l’armée soudanaise et les Forces de soutien rapide a provoqué la plus grave crise humanitaire du monde, nourrie par des parrains extérieurs.",
+   "reperes": [
+    {
+     "date": "15 avril 2023",
+     "texte": "Début de la guerre entre l’armée et les FSR",
+     "note": 1
+    },
+    {
+     "date": "automne 2025",
+     "texte": "Chute d’El-Fasher aux mains des FSR",
+     "note": 2
+    },
+    {
+     "date": "19 févr. 2026",
+     "texte": "Une mission de l’ONU évoque des « signes distinctifs d’un génocide »",
+     "note": 2
+    },
+    {
+     "date": "2026",
+     "texte": "Près de 75 % des civils tués l’ont été par des drones",
+     "note": 3
+    }
+   ],
+   "analyse": [
+    "La guerre a fait des dizaines de milliers de morts et déraciné plus de 11 millions de personnes [1]. Après El-Fasher, le front s’est déplacé vers le Kordofan, région pétrolière qui sépare le Darfour, tenu par les FSR, de l’est contrôlé par l’armée.",
+    "Le conflit est internationalisé : soutiens régionaux concurrents, mercenaires, trafic d’or. La mer Rouge voisine concentre les rivalités entre puissances du Golfe, Turquie, Égypte et Éthiopie, qui cherche un accès à la mer."
+   ],
+   "critique": "Le Soudan est la guerre que le monde regarde le moins, faute d’enjeu direct pour les grandes puissances. Ce désintérêt prolonge un conflit où la victoire militaire d’un camp paraît improbable.",
+   "notions": [
+    "FSR",
+    "Crise humanitaire",
+    "Guerre par procuration",
+    "Mer Rouge"
+   ],
+   "sources": [
+    "Le Temps, « Une mission de l’ONU dénonce des actes de génocide au Soudan », novembre 2026.",
+    "Amnesty International France, « Soudan : témoignages des massacres d’El-Fasher », 2026.",
+    "RFI, « Des drones responsables de près de 75 % des décès de civils », 17 novembre 2026."
+   ]
+  },
+  {
+   "n": 30,
+   "slug": "30-inde-pakistan-la-rivalite-nucleaire",
+   "theme": 5,
+   "title": "Inde-Pakistan : la rivalité nucléaire du sous-continent",
+   "essentiel": "Deux puissances nucléaires, une frontière disputée au Cachemire et des eaux partagées : la relation indo-pakistanaise reste l’une des plus dangereuses du monde.",
+   "reperes": [
+    {
+     "date": "1947",
+     "texte": "Partition et première guerre du Cachemire",
+     "note": 1
+    },
+    {
+     "date": "5 août 2019",
+     "texte": "Abrogation de l’article 370",
+     "note": 2
+    },
+    {
+     "date": "22 avril 2025",
+     "texte": "Attentat de Pahalgam",
+     "note": 3
+    },
+    {
+     "date": "7-10 mai 2025",
+     "texte": "Opération Sindoor puis cessez-le-feu",
+     "note": 3
+    }
+   ],
+   "analyse": [
+    "Depuis 1947, les deux pays se sont affrontés à plusieurs reprises. L’Inde a supprimé en 2019 le statut d’autonomie du Jammu-et-Cachemire [2]. Après l’attentat de Pahalgam, New Delhi a frappé le Pakistan et suspendu le traité de l’Indus ; quatre jours de combats ont précédé un cessez-le-feu [3].",
+    "La Chine, alliée du Pakistan et rivale frontalière de l’Inde, rend ce face-à-face triangulaire."
+   ],
+   "critique": "La dissuasion nucléaire n’empêche pas les crises ; elle les encadre. Chaque épisode abaisse le seuil de ce qui est jugé acceptable, avec un risque d’erreur de calcul.",
+   "notions": [
+    "Cachemire",
+    "Ligne de contrôle",
+    "Dissuasion",
+    "Traité de l’Indus"
+   ],
+   "sources": [
+    "Loi sur l’indépendance de l’Inde, Royaume-Uni, 1947.",
+    "Gouvernement de l’Inde, ordonnance présidentielle C.O. 272, 5 août 2019.",
+    "Gouvernement de l’Inde et ISPR (Pakistan), communiqués d’avril-mai 2025."
+   ]
+  },
+  {
+   "n": 31,
+   "slug": "31-l-afrique-dans-la-competition-mondiale",
+   "theme": 6,
+   "title": "L’Afrique dans la compétition mondiale",
+   "essentiel": "Continent le plus jeune du monde, l’Afrique attire toutes les puissances. Elle n’est plus seulement un objet de rivalités : elle négocie, diversifie ses partenaires et revendique sa place.",
+   "reperes": [
+    {
+     "date": "mars 2018",
+     "texte": "Signature de l’accord sur la ZLECAf à Kigali",
+     "note": 1
+    },
+    {
+     "date": "sept. 2023",
+     "texte": "L’Union africaine devient membre permanent du G20",
+     "note": 2
+    },
+    {
+     "date": "2050",
+     "texte": "≈ 2,5 milliards d’Africains attendus",
+     "note": 3
+    }
+   ],
+   "analyse": [
+    "Chine, Russie, Turquie, pays du Golfe, Inde, Europe : la concurrence porte sur les minerais, les infrastructures, la sécurité et l’influence. La zone de libre-échange continentale vise à porter le commerce intra-africain, encore faible [1].",
+    "L’entrée de l’Union africaine au G20 consacre son poids diplomatique [2]. La démographie peut devenir un dividende si l’emploi suit, ou une source d’instabilité dans le cas contraire [3]."
+   ],
+   "critique": "Le récit de l’« Afrique objet » masque la diversité des trajectoires : États émergents stables, puissances régionales, États effondrés. Parler de l’Afrique au singulier est déjà une erreur d’analyse.",
+   "notions": [
+    "ZLECAf",
+    "Dividende démographique",
+    "Diversification des partenariats",
+    "Agenda 2063"
+   ],
+   "sources": [
+    "Accord portant création de la Zone de libre-échange continentale africaine, Kigali, 21 mars 2018.",
+    "Déclaration des dirigeants du G20, New Delhi, 9-10 septembre 2023.",
+    "ONU DESA, World Population Prospects 2024."
+   ]
+  },
+  {
+   "n": 32,
+   "slug": "32-le-maghreb-et-la-question-du-sahara",
+   "theme": 6,
+   "title": "Le Maghreb et la question du Sahara",
+   "essentiel": "La rivalité entre le Maroc et l’Algérie structure le Maghreb. Le dossier du Sahara a basculé en 2025 lorsque le Conseil de sécurité a fait de l’autonomie sous souveraineté marocaine la base des négociations.",
+   "reperes": [
+    {
+     "date": "11 avril 2007",
+     "texte": "Le Maroc présente son initiative d’autonomie à l’ONU",
+     "note": 1
+    },
+    {
+     "date": "10 déc. 2020",
+     "texte": "Reconnaissance américaine de la souveraineté marocaine",
+     "note": 2
+    },
+    {
+     "date": "24 août 2021",
+     "texte": "L’Algérie rompt ses relations diplomatiques avec Rabat",
+     "note": 3
+    },
+    {
+     "date": "31 oct. 2025",
+     "texte": "Résolution 2797 : l’autonomie, solution « des plus réalisables »",
+     "note": 4
+    },
+    {
+     "date": "31 oct. 2026",
+     "texte": "Fin de la MINURSO après un double veto",
+     "note": 5
+    }
+   ],
+   "analyse": [
+    "La résolution 2797, adoptée par 11 voix et 3 abstentions, invite les parties à négocier sur la base de la proposition marocaine [4]. Elle prolonge des soutiens accumulés : Espagne (2022), France (2024), Royaume-Uni (2025).",
+    "Le 30 octobre 2026, la Russie a bloqué le texte américain qui rebaptisait la mission onusienne, et Washington a opposé son veto au contre-projet russe : faute de résolution, la MINURSO a pris fin [5]. Le rapport du Secrétaire général d’octobre 2026 saluait pourtant la reprise d’un dialogue direct incluant l’Algérie [6]."
+   ],
+   "critique": "La fin de la MINURSO ouvre une phase inédite : le dossier passe d’une logique de gestion onusienne à une négociation sur la mise en œuvre de l’autonomie. La normalisation maroco-algérienne reste la condition d’une intégration maghrébine qui coûte, par son absence, à toute la région.",
+   "notions": [
+    "Plan d’autonomie",
+    "MINURSO",
+    "Intégration maghrébine",
+    "Gazoduc atlantique"
+   ],
+   "sources": [
+    "Lettre du Représentant permanent du Maroc au Secrétaire général, S/2007/206, 11 avril 2007.",
+    "Proclamation présidentielle 10126, 10 décembre 2020.",
+    "Ministère algérien des Affaires étrangères, déclaration du 24 août 2021.",
+    "Conseil de sécurité, résolution 2797 (2025) ; ONU, communiqué SC/16208, 31 octobre 2025.",
+    "TelQuel, « Sahara : double veto au Conseil de sécurité, le mandat de la MINURSO n’est pas renouvelé », 30 octobre 2026.",
+    "Le360, analyse du rapport du Secrétaire général daté du 1er octobre 2026."
+   ]
+  },
+  {
+   "n": 33,
+   "slug": "33-la-mediterranee-mer-de-fractures",
+   "theme": 6,
+   "title": "La Méditerranée, mer de fractures",
+   "essentiel": "Espace de circulation entre trois continents, la Méditerranée concentre les écarts de développement, les routes migratoires, les rivalités gazières et plusieurs conflits non résolus.",
+   "reperes": [
+    {
+     "date": "1995",
+     "texte": "Processus de Barcelone",
+     "note": 1
+    },
+    {
+     "date": "2008",
+     "texte": "Union pour la Méditerranée",
+     "note": 2
+    },
+    {
+     "date": "depuis 2014",
+     "texte": "Plus de 30 000 migrants morts ou disparus en Méditerranée",
+     "note": 3
+    }
+   ],
+   "analyse": [
+    "Les projets d’intégration euro-méditerranéenne ont déçu : le partenariat de Barcelone et l’Union pour la Méditerranée n’ont pas réduit l’écart de prospérité entre les deux rives [1][2].",
+    "La Méditerranée orientale oppose la Turquie à la Grèce et à Chypre sur les zones maritimes et le gaz. La Libye reste divisée. À l’ouest, le détroit de Gibraltar est l’un des couloirs commerciaux les plus fréquentés du monde."
+   ],
+   "critique": "L’Europe traite la Méditerranée surtout comme une frontière migratoire, au détriment d’une stratégie de co-développement. Le Maroc, par son ancrage atlantique et africain, propose une lecture différente : la Méditerranée comme interface plutôt que comme rempart.",
+   "notions": [
+    "Euro-Méditerranée",
+    "Route migratoire",
+    "Gaz est-méditerranéen",
+    "Interface"
+   ],
+   "sources": [
+    "Déclaration de Barcelone, 27-28 novembre 1995.",
+    "Déclaration commune du sommet de Paris pour la Méditerranée, 13 juillet 2008.",
+    "OIM, Missing Migrants Project, données 2014-2024."
+   ]
+  },
+  {
+   "n": 34,
+   "slug": "34-le-moyen-orient-et-le-golfe",
+   "theme": 6,
+   "title": "Le Moyen-Orient et le Golfe après la guerre de 2026",
+   "essentiel": "La guerre déclenchée contre l’Iran le 28 février 2026 a fait d’Ormuz le centre de gravité de la région. Elle a affaibli Téhéran militairement sans résoudre ni la question nucléaire ni celle de la sécurité du Golfe.",
+   "reperes": [
+    {
+     "date": "sept. 2020",
+     "texte": "Accords d’Abraham",
+     "note": 1
+    },
+    {
+     "date": "10 mars 2023",
+     "texte": "Rapprochement Arabie saoudite–Iran sous médiation chinoise",
+     "note": 2
+    },
+    {
+     "date": "juin 2025",
+     "texte": "Guerre de douze jours entre Israël et l’Iran",
+     "note": 3
+    },
+    {
+     "date": "28 févr. 2026",
+     "texte": "Offensive israélo-américaine ; perturbation d’Ormuz",
+     "note": 4
+    }
+   ],
+   "analyse": [
+    "Avant la guerre, 125 à 140 navires franchissaient chaque jour le détroit ; fin mai 2026, ils n’étaient plus que 20 à 30 [4]. Malgré des trêves successives, le blocus américain des ports iraniens et le contrôle iranien du passage se sont répondu durant l’année.",
+    "Les économies du Golfe ont été inégalement touchées, selon leurs routes d’exportation alternatives [4]. Les stocks iraniens d’uranium enrichi n’ont pas été détruits, ce qui laisse entière la question nucléaire [5]."
+   ],
+   "critique": "La victoire opérationnelle n’a pas produit de victoire stratégique : l’Iran a montré qu’il pouvait tenir l’économie mondiale en otage. Toute architecture de sécurité régionale devra désormais intégrer la gestion d’Ormuz.",
+   "notions": [
+    "Ormuz",
+    "Axe de la résistance",
+    "Normalisation",
+    "Sécurité collective"
+   ],
+   "sources": [
+    "Accords d’Abraham, Washington, 15 septembre 2020.",
+    "Déclaration trilatérale Chine–Arabie saoudite–Iran, Pékin, 10 mars 2023.",
+    "AIEA et déclarations officielles, juin 2025.",
+    "Ifri, RAMSES 2027, chapitre sur les économies du Golfe face à la crise iranienne, 2026.",
+    "The Times of Israel (éd. française), « Trump clame la victoire, l’Iran affaibli s’impose à Ormuz », 2026."
+   ]
+  },
+  {
+   "n": 35,
+   "slug": "35-les-ameriques-latines-entre-washington",
+   "theme": 6,
+   "title": "Les Amériques latines entre Washington et Pékin",
+   "essentiel": "Riche en ressources et en démocraties fragiles, l’Amérique latine est redevenue un terrain de compétition. Washington y réaffirme une primauté que la Chine conteste par le commerce.",
+   "reperes": [
+    {
+     "date": "1823",
+     "texte": "Doctrine Monroe",
+     "note": 1
+    },
+    {
+     "date": "3 janv. 2026",
+     "texte": "Capture de Nicolás Maduro par les forces américaines",
+     "note": 2
+    },
+    {
+     "date": "nov. 2025",
+     "texte": "COP30 à Belém (Brésil)",
+     "note": 3
+    }
+   ],
+   "analyse": [
+    "La Chine est devenue le premier partenaire commercial de plusieurs pays sud-américains. Le « triangle du lithium » — Argentine, Bolivie, Chili — concentre une large part des ressources mondiales de ce métal [4].",
+    "L’opération américaine au Venezuela a marqué un retour explicite à la doctrine Monroe. Le pouvoir est resté aux mains d’un gouvernement intérimaire issu du régime, sous forte pression de Washington [2]."
+   ],
+   "critique": "La région oscille entre souverainisme et dépendance. Le Brésil, puissance régionale, défend une voie autonome par les BRICS et la diplomatie climatique, mais peine à fédérer ses voisins.",
+   "notions": [
+    "Doctrine Monroe",
+    "Triangle du lithium",
+    "Narco-État",
+    "Souverainisme"
+   ],
+   "sources": [
+    "Message du président James Monroe au Congrès, 2 décembre 1823.",
+    "Congressional Research Service, R49186, 24 novembre 2026.",
+    "CCNUCC, COP30, Belém, novembre 2025.",
+    "U.S. Geological Survey, Mineral Commodity Summaries 2025, « Lithium »."
+   ]
+  },
+  {
+   "n": 36,
+   "slug": "36-la-dissuasion-nucleaire-et-la-proliferation",
+   "theme": 7,
+   "title": "La dissuasion nucléaire et la prolifération",
+   "essentiel": "L’arme nucléaire reste l’ultime garantie de sécurité des États qui la possèdent. L’architecture de contrôle des armements héritée de la guerre froide s’effondre, tandis que les tentations de prolifération se multiplient.",
+   "reperes": [
+    {
+     "date": "1968",
+     "texte": "Ouverture à la signature du TNP (en vigueur en 1970)",
+     "note": 1
+    },
+    {
+     "date": "janv. 2025",
+     "texte": "≈ 12 241 ogives nucléaires dans le monde",
+     "note": 2
+    },
+    {
+     "date": "5 févr. 2026",
+     "texte": "Expiration du traité New START",
+     "note": 3
+    }
+   ],
+   "analyse": [
+    "Neuf États détiennent l’arme nucléaire. Les États-Unis et la Russie possèdent ensemble près de 90 % des ogives ; la Chine augmente rapidement son arsenal [2].",
+    "L’expiration de New START laisse les deux premières puissances nucléaires sans plafond contraignant pour la première fois depuis les années 1970 [3]. La guerre contre l’Iran, le pacte saoudo-pakistanais et le débat européen sur l’extension de la dissuasion française rouvrent la question de la prolifération."
+   ],
+   "critique": "La dissuasion a évité la guerre entre grandes puissances depuis 1945 ; elle n’a empêché ni les guerres par procuration ni le chantage. L’Ukraine, qui avait renoncé à l’arsenal hérité de l’URSS en 1994, est devenue un argument pour ceux qui veulent la bombe.",
+   "notions": [
+    "TNP",
+    "Seuil nucléaire",
+    "Dissuasion élargie",
+    "Contrôle des armements"
+   ],
+   "sources": [
+    "Traité sur la non-prolifération des armes nucléaires, 1er juillet 1968.",
+    "SIPRI Yearbook 2025, chapitre « World nuclear forces ».",
+    "Traité New START, Prague, 8 avril 2010, art. XIV (durée prolongée jusqu’au 5 février 2026)."
+   ]
+  },
+  {
+   "n": 37,
+   "slug": "37-les-alliances-militaires-et-l-otan",
+   "theme": 7,
+   "title": "Les alliances militaires et l’OTAN",
+   "essentiel": "Les alliances permettent aux États de mutualiser leur sécurité. L’OTAN, la plus ancienne et la plus puissante, s’est élargie et réarmée depuis 2022, mais doute de la solidité de l’engagement américain.",
+   "reperes": [
+    {
+     "date": "1949",
+     "texte": "Traité de Washington, article 5",
+     "note": 1
+    },
+    {
+     "date": "2023-2024",
+     "texte": "Adhésion de la Finlande puis de la Suède : 32 membres",
+     "note": 2
+    },
+    {
+     "date": "juin 2025",
+     "texte": "Sommet de La Haye : objectif de 5 % du PIB en 2035",
+     "note": 3
+    }
+   ],
+   "analyse": [
+    "L’article 5, selon lequel une attaque contre un allié est une attaque contre tous, n’a été invoqué qu’une fois, après le 11 septembre 2001 [1]. L’invasion de l’Ukraine a mis fin à la neutralité finlandaise et suédoise [2].",
+    "À La Haye, les alliés se sont engagés à consacrer 5 % de leur PIB à la sécurité d’ici 2035, dont 3,5 % pour la défense au sens strict [3]. Ailleurs, les alignements souples — Quad, AUKUS, Organisation de coopération de Shanghai — se substituent aux alliances formelles."
+   ],
+   "critique": "Une alliance vaut ce que vaut la crédibilité de son garant. La pression américaine sur le partage du fardeau a accéléré le réarmement européen, mais elle a aussi installé un doute que les budgets seuls ne dissipent pas.",
+   "notions": [
+    "Article 5",
+    "Partage du fardeau",
+    "Alignement",
+    "Défense collective"
+   ],
+   "sources": [
+    "Traité de l’Atlantique Nord, Washington, 4 avril 1949.",
+    "OTAN, communiqués d’adhésion, 4 avril 2023 et 7 mars 2024.",
+    "OTAN, Déclaration du sommet de La Haye, 25 juin 2025."
+   ]
+  },
+  {
+   "n": 38,
+   "slug": "38-l-onu-et-la-crise-du-multilateralisme",
+   "theme": 7,
+   "title": "L’ONU et la crise du multilatéralisme",
+   "essentiel": "Seule organisation universelle, l’ONU reste irremplaçable pour l’humanitaire et le droit. Mais son Conseil de sécurité, paralysé par les veto, peine à remplir sa mission de paix.",
+   "reperes": [
+    {
+     "date": "1945",
+     "texte": "Charte de San Francisco : 51 États fondateurs",
+     "note": 1
+    },
+    {
+     "date": "2011",
+     "texte": "Soudan du Sud, 193e État membre",
+     "note": 2
+    },
+    {
+     "date": "30 oct. 2026",
+     "texte": "Double veto : fin de la MINURSO",
+     "note": 3
+    }
+   ],
+   "analyse": [
+    "Le Conseil de sécurité reflète le rapport de force de 1945 : cinq membres permanents dotés du veto, aucune représentation permanente de l’Afrique ou de l’Amérique latine [1]. Les veto croisés sur l’Ukraine, Gaza ou le Sahara illustrent son blocage [3].",
+    "L’Organisation traverse aussi une crise financière, aggravée par la réduction des contributions américaines en 2025. Le mandat d’António Guterres s’achève le 31 décembre 2026."
+   ],
+   "critique": "Le multilatéralisme ne disparaît pas : il se fragmente en coalitions ad hoc, en clubs (G7, BRICS, G20) et en dispositifs comme le Conseil de la paix pour Gaza. Plus souple, cette diplomatie est aussi moins inclusive et moins légitime.",
+   "notions": [
+    "Conseil de sécurité",
+    "Veto",
+    "Multilatéralisme",
+    "Minilatéralisme"
+   ],
+   "sources": [
+    "Charte des Nations unies, 26 juin 1945.",
+    "Assemblée générale, résolution 65/308, 14 juillet 2011.",
+    "TelQuel, 30 octobre 2026."
+   ]
+  },
+  {
+   "n": 39,
+   "slug": "39-geoeconomie-sanctions-droits-de-douane",
+   "theme": 7,
+   "title": "Géoéconomie : sanctions, droits de douane et contrôles",
+   "essentiel": "Les flux commerciaux, financiers et technologiques sont devenus des armes. Sanctions, tarifs et contrôles à l’exportation remplacent souvent la force, sans en avoir toujours l’efficacité.",
+   "reperes": [
+    {
+     "date": "2019",
+     "texte": "Farrell et Newman théorisent l’« interdépendance militarisée »",
+     "note": 1
+    },
+    {
+     "date": "fév.-mars 2022",
+     "texte": "Gel des réserves de la Banque de Russie, exclusion de banques de SWIFT",
+     "note": 2
+    },
+    {
+     "date": "7 oct. 2022",
+     "texte": "Contrôles américains sur les semi-conducteurs avancés",
+     "note": 3
+    },
+    {
+     "date": "2025",
+     "texte": "Restrictions chinoises sur les terres rares",
+     "note": 4
+    }
+   ],
+   "analyse": [
+    "Les États qui contrôlent les nœuds d’un réseau — dollar, messagerie bancaire, logiciels de conception de puces — peuvent couper l’accès de leurs adversaires [1]. Les sanctions contre la Russie ont été les plus larges jamais imposées à une grande économie [2].",
+    "La Chine riposte avec ses propres leviers : terres rares, aimants, graphite [4]. La géoéconomie devient réciproque."
+   ],
+   "critique": "Les sanctions affaiblissent rarement un régime au point de changer sa politique ; elles réorientent ses échanges. Chaque usage de l’arme financière encourage aussi la recherche d’alternatives au dollar.",
+   "notions": [
+    "Interdépendance militarisée",
+    "Sanctions",
+    "Contrôles à l’export",
+    "Coercition économique"
+   ],
+   "sources": [
+    "Farrell H., Newman A., « Weaponized Interdependence », International Security, vol. 44, n° 1, 2019.",
+    "Conseil de l’UE, décisions de février-mars 2022 ; déclaration conjointe UE–États-Unis–G7, 26 février 2022.",
+    "U.S. Bureau of Industry and Security, règle du 7 octobre 2022.",
+    "Ministère chinois du Commerce, annonces d’avril et d’octobre 2025."
+   ]
+  },
+  {
+   "n": 40,
+   "slug": "40-la-guerre-de-l-information",
+   "theme": 7,
+   "title": "La guerre de l’information",
+   "essentiel": "Désinformation, ingérences électorales, manipulation par les réseaux sociaux : la bataille des récits est devenue un champ de la confrontation entre puissances, amplifié par l’intelligence artificielle.",
+   "reperes": [
+    {
+     "date": "2016",
+     "texte": "Ingérence russe dans la présidentielle américaine",
+     "note": 1
+    },
+    {
+     "date": "13 juil. 2021",
+     "texte": "Création de Viginum en France",
+     "note": 2
+    },
+    {
+     "date": "6 déc. 2024",
+     "texte": "Annulation du premier tour de la présidentielle roumaine",
+     "note": 3
+    }
+   ],
+   "analyse": [
+    "Le rapport Mueller a documenté une campagne d’influence numérique visant l’élection américaine de 2016 [1]. En Roumanie, la Cour constitutionnelle a annulé un scrutin présidentiel après des révélations sur une campagne coordonnée sur TikTok [3].",
+    "Les démocraties s’organisent : services de vigilance comme Viginum [2], règlement européen sur les services numériques. Les régimes autoritaires invoquent de leur côté la « souveraineté informationnelle » pour contrôler leur espace numérique."
+   ],
+   "critique": "La lutte contre la désinformation pose un dilemme démocratique : protéger le débat sans le censurer. Les contenus générés par IA rendent la preuve plus difficile et la défiance plus générale.",
+   "notions": [
+    "Guerre cognitive",
+    "Ingérence",
+    "Désinformation",
+    "Souveraineté informationnelle"
+   ],
+   "sources": [
+    "Mueller R., Report on the Investigation into Russian Interference in the 2016 Presidential Election, Washington, 2019.",
+    "Décret n° 2021-922 du 13 juillet 2021 portant création de Viginum.",
+    "Cour constitutionnelle de Roumanie, arrêt n° 32 du 6 décembre 2024."
+   ]
+  },
+  {
+   "n": 41,
+   "slug": "41-la-mondialisation-et-ses-consequences",
+   "theme": 8,
+   "title": "La mondialisation et ses conséquences",
+   "essentiel": "La mondialisation a sorti des centaines de millions de personnes de la pauvreté et désindustrialisé des régions entières. Elle ne recule pas, mais elle se fragmente et se politise.",
+   "reperes": [
+    {
+     "date": "1995",
+     "texte": "Création de l’OMC",
+     "note": 1
+    },
+    {
+     "date": "2001",
+     "texte": "Adhésion de la Chine à l’OMC",
+     "note": 2
+    },
+    {
+     "date": "2008",
+     "texte": "Crise financière mondiale",
+     "note": 3
+    },
+    {
+     "date": "2025",
+     "texte": "Hausse généralisée des droits de douane américains",
+     "note": 4
+    }
+   ],
+   "analyse": [
+    "Richard Baldwin a montré comment la révolution numérique a permis de fragmenter la production en chaînes de valeur mondiales et de faire converger une partie du Sud [5]. La « courbe de l’éléphant » de Branko Milanovic résume les gagnants — classes moyennes asiatiques, 1 % le plus riche — et les perdants : classes populaires des pays riches [6].",
+    "Depuis la crise de 2008, puis la pandémie et la guerre en Ukraine, on parle de démondialisation. Les échanges continuent pourtant de croître ; ce qui change, c’est leur géographie : commerce entre pays « amis », relocalisations, blocs."
+   ],
+   "critique": "Le terme de démondialisation est trompeur : le monde se régionalise et se sécurise plus qu’il ne se ferme. La question politique est celle de la répartition des gains, que les gouvernements ont longtemps négligée.",
+   "notions": [
+    "Chaînes de valeur",
+    "Friend-shoring",
+    "Démondialisation",
+    "Courbe de l’éléphant"
+   ],
+   "sources": [
+    "Accord de Marrakech instituant l’OMC, 1994.",
+    "OMC, Protocole d’accession de la Chine, WT/L/432, 23 novembre 2001.",
+    "FMI, World Economic Outlook, avril 2009.",
+    "Maison-Blanche, Executive Order 14257, 2 avril 2025.",
+    "Baldwin R., The Great Convergence, Cambridge (MA), Belknap Press, 2016.",
+    "Milanovic B., Global Inequality, Cambridge (MA), Harvard University Press, 2016."
+   ]
+  },
+  {
+   "n": 42,
+   "slug": "42-les-enjeux-energetiques-et-environnementaux",
+   "theme": 8,
+   "title": "Les enjeux énergétiques et environnementaux",
+   "essentiel": "La sécurité énergétique est revenue au premier plan avec deux chocs successifs : le gaz russe en 2022, Ormuz en 2026. La transition climatique, elle, déplace les dépendances vers les métaux.",
+   "reperes": [
+    {
+     "date": "2015",
+     "texte": "Accord de Paris",
+     "note": 1
+    },
+    {
+     "date": "2022",
+     "texte": "Choc gazier européen",
+     "note": 2
+    },
+    {
+     "date": "mai 2026",
+     "texte": "11,2 Mb/j de production interrompue dans le Golfe",
+     "note": 3
+    },
+    {
+     "date": "nov. 2025",
+     "texte": "COP30 à Belém",
+     "note": 4
+    }
+   ],
+   "analyse": [
+    "La fermeture partielle d’Ormuz a provoqué la plus forte interruption d’offre pétrolière depuis des décennies et renvoyé le baril au-dessus de 100 dollars [3]. Elle rappelle que la géographie des hydrocarbures reste décisive.",
+    "La transition crée de nouvelles géopolitiques : terres rares, cuivre, lithium, hydrogène vert. Le Maroc, avec ses complexes solaires et ses projets d’hydrogène, se positionne comme fournisseur d’énergie décarbonée pour l’Europe."
+   ],
+   "critique": "Les chocs énergétiques accélèrent la transition dans certains pays et la ralentissent dans d’autres. La sécurité climatique — sécheresses, migrations, conflits pour l’eau — reste le parent pauvre des stratégies de défense.",
+   "notions": [
+    "Sécurité énergétique",
+    "Transition",
+    "Pétro-États",
+    "Sécurité climatique"
+   ],
+   "sources": [
+    "Accord de Paris, 12 décembre 2015.",
+    "AIE, World Energy Outlook 2022.",
+    "U.S. EIA, Short-Term Energy Outlook, juillet 2026 (repris par l’AFP).",
+    "CCNUCC, COP30, Belém, novembre 2025."
+   ]
+  },
+  {
+   "n": 43,
+   "slug": "43-les-migrations-internationales",
+   "theme": 8,
+   "title": "Les migrations internationales",
+   "essentiel": "Les migrations sont un fait structurel du monde, majoritairement régional et économique. Leur politisation dans les pays du Nord en fait un enjeu diplomatique et parfois une arme.",
+   "reperes": [
+    {
+     "date": "2024",
+     "texte": "304 millions de migrants internationaux",
+     "note": 1
+    },
+    {
+     "date": "fin 2024",
+     "texte": "123,2 millions de personnes déplacées de force",
+     "note": 2
+    },
+    {
+     "date": "2024",
+     "texte": "685 Md$ de transferts vers les pays à revenu faible et intermédiaire",
+     "note": 3
+    },
+    {
+     "date": "juin 2026",
+     "texte": "Entrée en application du pacte européen sur la migration et l’asile",
+     "note": 4
+    }
+   ],
+   "analyse": [
+    "Les migrants représentent environ 3,7 % de la population mondiale [1]. Les déplacements forcés ont plus que doublé en dix ans, sous l’effet des guerres au Soudan, en Syrie, en Ukraine ou à Gaza [2]. Les transferts de fonds des diasporas dépassent l’aide publique au développement [3].",
+    "Certains États instrumentalisent les flux pour faire pression sur leurs voisins, comme la Biélorussie à la frontière polonaise en 2021. Le Maroc, pays d’émigration, de transit et désormais d’installation, est un partenaire central de l’Europe."
+   ],
+   "critique": "Le débat public surestime souvent l’ampleur des flux vers le Nord et sous-estime le vieillissement qui rend la main-d’œuvre étrangère nécessaire. La question n’est pas d’arrêter les migrations, mais de les gouverner.",
+   "notions": [
+    "Déplacés forcés",
+    "Transferts de fonds",
+    "Externalisation",
+    "Instrumentalisation"
+   ],
+   "sources": [
+    "ONU DESA, International Migrant Stock 2024.",
+    "HCR, Global Trends: Forced Displacement in 2024, juin 2025.",
+    "Banque mondiale, Migration and Development Brief, 2025.",
+    "Règlements (UE) 2024/1351 et suivants, adoptés le 14 mai 2024."
+   ]
+  },
+  {
+   "n": 44,
+   "slug": "44-les-nouvelles-technologies",
+   "theme": 8,
+   "title": "Les nouvelles technologies, cœur de la puissance",
+   "essentiel": "Semi-conducteurs, intelligence artificielle, quantique, espace : la maîtrise des technologies de rupture détermine désormais la hiérarchie des puissances, et la rivalité sino-américaine s’y joue en premier.",
+   "reperes": [
+    {
+     "date": "août 2022",
+     "texte": "CHIPS and Science Act aux États-Unis",
+     "note": 1
+    },
+    {
+     "date": "2024",
+     "texte": "Règlement européen sur l’intelligence artificielle",
+     "note": 2
+    },
+    {
+     "date": "janv. 2025",
+     "texte": "Le modèle chinois DeepSeek-R1 bouscule les marchés",
+     "note": 3
+    }
+   ],
+   "analyse": [
+    "Les puces les plus avancées sont produites pour l’essentiel à Taïwan, avec des machines néerlandaises et des logiciels américains. Washington subventionne leur relocalisation et restreint leur exportation vers la Chine [1].",
+    "L’IA est devenue une course de puissance de calcul, d’énergie et de talents. L’Europe régule [2], les États-Unis innovent, la Chine démontre qu’elle peut rivaliser à moindre coût [3]."
+   ],
+   "critique": "La technologie crée de nouvelles dépendances et de nouveaux acteurs : quelques entreprises privées pèsent désormais autant que des États. La gouvernance mondiale de l’IA reste embryonnaire.",
+   "notions": [
+    "Semi-conducteurs",
+    "Souveraineté technologique",
+    "Puissance de calcul",
+    "Découplage"
+   ],
+   "sources": [
+    "CHIPS and Science Act, Public Law 117-167, 9 août 2022.",
+    "Règlement (UE) 2024/1689 du 13 juin 2024 sur l’intelligence artificielle.",
+    "DeepSeek-AI, « DeepSeek-R1 », rapport technique, janvier 2025."
+   ]
+  },
+  {
+   "n": 45,
+   "slug": "45-les-defis-demographiques-et-economiques",
+   "theme": 8,
+   "title": "Les défis démographiques et économiques",
+   "essentiel": "Le monde vieillit, à des rythmes inégaux. Ce basculement démographique, combiné à un endettement record, redessinera la puissance d’ici 2050.",
+   "reperes": [
+    {
+     "date": "2024",
+     "texte": "8,2 milliards d’habitants",
+     "note": 1
+    },
+    {
+     "date": "années 2080",
+     "texte": "Pic attendu vers 10,3 milliards",
+     "note": 1
+    },
+    {
+     "date": "2024",
+     "texte": "Le dollar représente près de 58 % des réserves de change déclarées",
+     "note": 2
+    },
+    {
+     "date": "2024",
+     "texte": "Maroc : 36,8 millions d’habitants, fécondité de 1,97 enfant par femme",
+     "note": 3
+    }
+   ],
+   "analyse": [
+    "La Chine, l’Europe, le Japon et la Corée du Sud entrent dans un déclin démographique durable. L’Afrique subsaharienne et l’Asie du Sud porteront l’essentiel de la croissance [1]. Le Maroc est passé sous le seuil de renouvellement des générations [3].",
+    "La dette publique mondiale pourrait approcher 100 % du PIB d’ici la fin de la décennie [4]. Le dollar reste dominant, même si sa part dans les réserves s’érode lentement au profit de monnaies secondaires et de l’or [2]."
+   ],
+   "critique": "La démographie n’est pas un destin : productivité, immigration et automatisation peuvent compenser le vieillissement. Mais elle fixe le cadre dans lequel se jouent les choix économiques des prochaines décennies.",
+   "notions": [
+    "Transition démographique",
+    "Vieillissement",
+    "Dédollarisation",
+    "Soutenabilité de la dette"
+   ],
+   "sources": [
+    "ONU DESA, World Population Prospects 2024.",
+    "FMI, Currency Composition of Official Foreign Exchange Reserves (COFER), 2025.",
+    "Haut-Commissariat au Plan, Recensement général de la population et de l’habitat 2024.",
+    "FMI, Fiscal Monitor, octobre 2024."
+   ]
+  },
+  {
+   "n": 46,
+   "slug": "46-les-evolutions-possibles-de-l-ordre-mondial",
+   "theme": 9,
+   "title": "Les évolutions possibles de l’ordre mondial",
+   "essentiel": "Aucun scénario n’est écrit. Entre bipolarité sino-américaine, multipolarité instable et monde sans leader, l’ordre de 2030 dépendra de choix politiques autant que de rapports de force.",
+   "reperes": [
+    {
+     "date": "1991",
+     "texte": "Fin de l’URSS et moment unipolaire",
+     "note": 1
+    },
+    {
+     "date": "2012",
+     "texte": "Ian Bremmer décrit un monde « G-Zéro »",
+     "note": 2
+    },
+    {
+     "date": "2017",
+     "texte": "Graham Allison popularise le « piège de Thucydide »",
+     "note": 3
+    }
+   ],
+   "analyse": [
+    "Quatre scénarios structurent la prospective. Une nouvelle bipolarité, organisée autour de Washington et Pékin. Une multipolarité instable, où les puissances moyennes arbitrent. Un monde « G-Zéro », sans puissance disposée à fournir des biens publics mondiaux [2]. Ou un monde « multiplexe », fait d’ordres régionaux superposés [4].",
+    "Allison a recensé seize cas historiques de puissance montante défiant une puissance établie : douze ont abouti à la guerre [3]. Le chiffre est discuté, mais il rappelle que les transitions de puissance sont des moments dangereux."
+   ],
+   "critique": "Les scénarios ne sont pas des prédictions : ce sont des outils pour se préparer. Le plus probable, à l’horizon 2030, est un mélange — bipolarité militaire et technologique, multipolarité économique et diplomatique.",
+   "notions": [
+    "Bipolarité",
+    "Multipolarité",
+    "G-Zéro",
+    "Transition de puissance"
+   ],
+   "sources": [
+    "Krauthammer C., « The Unipolar Moment », Foreign Affairs, vol. 70, n° 1, 1990-1991.",
+    "Bremmer I., Every Nation for Itself, New York, Portfolio, 2012.",
+    "Allison G., Destined for War, Boston, Houghton Mifflin Harcourt, 2017.",
+    "Acharya A., The End of American World Order, Cambridge, Polity, 2014."
+   ]
+  },
+  {
+   "n": 47,
+   "slug": "47-les-transformations-des-rapports-de-puissance",
+   "theme": 9,
+   "title": "Les transformations des rapports de puissance",
+   "essentiel": "La puissance se déplace vers l’Asie, se disperse entre davantage d’acteurs et change de nature : données, réseaux et capacités industrielles comptent autant que les divisions blindées.",
+   "reperes": [
+    {
+     "date": "2014-2016",
+     "texte": "Le PIB chinois en parité de pouvoir d’achat dépasse celui des États-Unis",
+     "note": 1
+    },
+    {
+     "date": "2024",
+     "texte": "L’Asie concentre la majorité de la croissance mondiale",
+     "note": 1
+    },
+    {
+     "date": "2021",
+     "texte": "Le renseignement américain publie Global Trends 2040",
+     "note": 2
+    }
+   ],
+   "analyse": [
+    "Le centre de gravité économique du monde est revenu vers l’Asie après deux siècles de domination occidentale [1]. La puissance militaire, elle, reste concentrée : les États-Unis et la Chine pèsent à eux deux près de la moitié des dépenses mondiales [3].",
+    "Les acteurs se multiplient : entreprises technologiques, fonds souverains, groupes armés non étatiques, diasporas. Un milliardaire peut aujourd’hui peser sur un théâtre de guerre par ses satellites."
+   ],
+   "critique": "Les indicateurs classiques — PIB, budgets militaires — mesurent mal la capacité de transformer des ressources en résultats. La guerre en Ukraine comme celle du Golfe montrent l’importance de la production industrielle et de l’endurance.",
+   "notions": [
+    "Diffusion de la puissance",
+    "Basculement vers l’Asie",
+    "Acteurs non étatiques",
+    "Endurance"
+   ],
+   "sources": [
+    "FMI, World Economic Outlook Database, édition 2025.",
+    "National Intelligence Council, Global Trends 2040: A More Contested World, mars 2021.",
+    "SIPRI, Trends in World Military Expenditure, 2024, avril 2025."
+   ]
+  },
+  {
+   "n": 48,
+   "slug": "48-le-sud-global-et-les-brics",
+   "theme": 9,
+   "title": "Le Sud global et les BRICS",
+   "essentiel": "Le « Sud global » n’est pas un bloc mais une revendication : plus de voix dans la gouvernance mondiale, moins de doubles standards. Les BRICS élargis en sont la vitrine, non l’alliance.",
+   "reperes": [
+    {
+     "date": "1955",
+     "texte": "Conférence de Bandung",
+     "note": 1
+    },
+    {
+     "date": "2009",
+     "texte": "Premier sommet des BRIC à Iekaterinbourg",
+     "note": 2
+    },
+    {
+     "date": "2024-2025",
+     "texte": "Élargissement : Égypte, Éthiopie, Iran, Émirats, puis Indonésie",
+     "note": 3
+    }
+   ],
+   "analyse": [
+    "L’héritage de Bandung et du non-alignement nourrit une diplomatie de la non-appartenance [1]. Les BRICS réunissent des démocraties et des autocraties, des rivaux (Inde et Chine) et des partenaires des États-Unis [3].",
+    "Leur agenda commun reste limité : réforme des institutions financières, usage accru des monnaies nationales, Nouvelle banque de développement. L’idée d’une monnaie commune est restée sans suite."
+   ],
+   "critique": "Le Sud global gagne en influence par sa capacité à refuser l’alignement, comme l’ont montré les votes sur l’Ukraine. Mais l’hétérogénéité de ses membres l’empêche de proposer un ordre alternatif cohérent.",
+   "notions": [
+    "Non-alignement",
+    "Sud global",
+    "BRICS",
+    "Réforme de la gouvernance"
+   ],
+   "sources": [
+    "Communiqué final de la conférence afro-asiatique de Bandung, 24 avril 1955.",
+    "Déclaration conjointe des dirigeants des BRIC, Iekaterinbourg, 16 juin 2009.",
+    "Déclaration de Johannesburg II, août 2023 ; présidence brésilienne des BRICS, communiqué du 6 janvier 2025."
+   ]
+  },
+  {
+   "n": 49,
+   "slug": "49-perspectives-les-risques-de-la-decennie",
+   "theme": 9,
+   "title": "Perspectives géopolitiques : les risques de la décennie",
+   "essentiel": "À l’horizon 2030, cinq risques dominent : un conflit autour de Taïwan, l’érosion nucléaire, la fermeture des détroits, le choc climatique et la course non régulée à l’IA.",
+   "reperes": [
+    {
+     "date": "2021",
+     "texte": "Global Trends 2040 : cinq scénarios pour le monde",
+     "note": 1
+    },
+    {
+     "date": "2025",
+     "texte": "Le Forum économique mondial place les conflits armés en tête des risques",
+     "note": 2
+    },
+    {
+     "date": "2026",
+     "texte": "Fin de New START, guerre du Golfe, MINURSO dissoute",
+     "note": 3
+    }
+   ],
+   "analyse": [
+    "Les exercices de prospective convergent : le monde de 2030 sera plus contesté, plus fragmenté et plus exposé aux chocs systémiques [1][2]. L’année 2026 a confirmé cette tendance par l’accumulation des ruptures.",
+    "La méthode compte autant que les scénarios : suivre les signaux faibles, distinguer tendances lourdes et incertitudes, croiser les échelles. C’est la meilleure défense contre la surprise stratégique."
+   ],
+   "critique": "Les grands chocs sont rarement des inconnues absolues ; ils sont plutôt des risques connus que les décideurs n’ont pas voulu prendre au sérieux. Ormuz en 2026 en est l’illustration.",
+   "notions": [
+    "Prospective",
+    "Signal faible",
+    "Surprise stratégique",
+    "Risque systémique"
+   ],
+   "sources": [
+    "National Intelligence Council, Global Trends 2040, mars 2021.",
+    "Forum économique mondial, Global Risks Report 2025, janvier 2025.",
+    "Voir les fiches 34, 36 et 38."
+   ]
+  },
+  {
+   "n": 50,
+   "slug": "50-le-maroc-dans-la-recomposition-du-monde",
+   "theme": 9,
+   "title": "Le Maroc dans la recomposition du monde",
+   "essentiel": "Puissance moyenne à la charnière de l’Europe, de l’Afrique et de l’Atlantique, le Maroc a fait de sa position une stratégie : diversification des partenaires, ancrage africain et diplomatie de la souveraineté.",
+   "reperes": [
+    {
+     "date": "30 janv. 2017",
+     "texte": "Retour du Maroc à l’Union africaine",
+     "note": 1
+    },
+    {
+     "date": "6 nov. 2023",
+     "texte": "Initiative royale pour l’accès des États du Sahel à l’Atlantique",
+     "note": 2
+    },
+    {
+     "date": "31 oct. 2025",
+     "texte": "Résolution 2797 du Conseil de sécurité",
+     "note": 3
+    },
+    {
+     "date": "2030",
+     "texte": "Coupe du monde co-organisée avec l’Espagne et le Portugal",
+     "note": 4
+    }
+   ],
+   "analyse": [
+    "Les orientations royales ont fixé un cap constant : profondeur africaine, façade atlantique, partenariats multiples avec l’Europe, les États-Unis, le Golfe et la Chine [2]. Le pays dispose d’atouts rares : phosphates, Tanger Med, stabilité institutionnelle, réseau diplomatique étendu.",
+    "La question du Sahara a connu en 2025 une avancée décisive au Conseil de sécurité [3]. La participation d’officiers marocains à la force de stabilisation de Gaza illustre une diplomatie qui assume désormais une présence au-delà de son voisinage."
+   ],
+   "critique": "Les vulnérabilités sont connues : stress hydrique, emploi des jeunes, inégalités territoriales, que les mobilisations de la jeunesse de l’automne 2025 ont rappelées à l’action gouvernementale. La puissance extérieure du Maroc dépendra de sa capacité à transformer ces défis internes en cohésion.",
+   "notions": [
+    "Façade atlantique",
+    "Profondeur africaine",
+    "Diplomatie de la souveraineté",
+    "Puissance d’interface"
+   ],
+   "sources": [
+    "Union africaine, 28e session ordinaire de la Conférence, Addis-Abeba, 30 janvier 2017.",
+    "Discours royal à l’occasion du 48e anniversaire de la Marche verte, 6 novembre 2023.",
+    "Conseil de sécurité, résolution 2797 (2025).",
+    "FIFA, Congrès extraordinaire, 11 décembre 2024."
+   ]
+  }
+ ]
+}

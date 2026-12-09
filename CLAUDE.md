@@ -31,6 +31,7 @@ publié sur https://hafidboutchakkoucht.crossborders.ngo (GitHub Pages, branche 
 | Jeunesses, travaux en cours, page « Autres engagements » | `sections.py` |
 | Vidéothèque | `videotheque.py`, fichiers dans `media/videos/` |
 | Lexique, questionnaire, fiches France | `lexique.py`, `questionnaire.py`, `fiches_fr.py` |
+| La géopolitique en 50 fiches (français) | `geopolitique.json`, `geopolitique.py`, fonctions `geo_*` de `build.py` |
 | Mise en page, polices intégrées (licence OFL) | `assets/style.css`, `assets/fonts/` |
 
 Quatre langues : français (racine), `en/`, `es/`, `ar/` (droite à gauche). Tout texte ajouté existe dans les quatre.
