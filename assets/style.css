@@ -465,3 +465,9 @@ section.s2{border-top:0;margin-top:0;padding:clamp(48px,7vw,80px) 0 0}
 @media (max-width:760px){.glist{grid-template-columns:1fr}.gplan{height:44px}.gplan span{display:none}}
 @media print{.gplan,.pager,.gback{display:none}}
 .geo .toolbar+.gtheme{margin-top:12px}
+.cles h1{margin-bottom:.1em}
+.colls{margin-top:2em}
+.colls .soon h3{color:var(--muted)}
+.colls .soon .bmeta{color:var(--gold)}
+#droit{padding-top:clamp(28px,5vw,56px);border-top:1px solid var(--rule)}
+#droit h2{margin:.3em 0 .2em}

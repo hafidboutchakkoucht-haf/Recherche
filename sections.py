@@ -3,7 +3,7 @@ S[langue][clé].  Les fiches elles-mêmes (contenu juridique) sont dans fiches.j
 
 S = {
     "fr": dict(
-        nav_doc="Jeunesses", nav_fiches="Fiches", nav_parcours="Parcours", nav_etudes="Études",
+        nav_doc="Jeunesses", nav_fiches="Clés de lecture", nav_parcours="Parcours", nav_etudes="Études",
         tagline="Relier le droit, les territoires et l’information, d’une rive à l’autre de la Méditerranée.",
         role="Chercheur · droit pénal comparé, science politique et relations internationales",
         n_fiches="fiches de droit pénal marocain", n_langs="langues de travail",
@@ -57,7 +57,7 @@ S = {
               ("Ouverture", "Quatre langues de travail et une vie entre deux rives de la Méditerranée.")],
     ),
     "en": dict(
-        nav_doc="Youth", nav_fiches="Fact sheets", nav_parcours="Background", nav_etudes="Studies",
+        nav_doc="Youth", nav_fiches="Key readings", nav_parcours="Background", nav_etudes="Studies",
         tagline="Connecting law, territories and information, from one shore of the Mediterranean to the other.",
         role="Researcher · comparative criminal law, political science and international relations",
         n_fiches="fact sheets on Moroccan criminal law", n_langs="working languages",
@@ -106,7 +106,7 @@ S = {
               ("Openness", "Four working languages and a life between two shores of the Mediterranean.")],
     ),
     "es": dict(
-        nav_doc="Juventudes", nav_fiches="Fichas", nav_parcours="Trayectoria", nav_etudes="Estudios",
+        nav_doc="Juventudes", nav_fiches="Claves de lectura", nav_parcours="Trayectoria", nav_etudes="Estudios",
         tagline="Unir el derecho, los territorios y la información, de una orilla a otra del Mediterráneo.",
         role="Investigador · derecho penal comparado, ciencia política y relaciones internacionales",
         n_fiches="fichas de derecho penal marroquí", n_langs="lenguas de trabajo",
@@ -155,7 +155,7 @@ S = {
               ("Apertura", "Cuatro lenguas de trabajo y una vida entre dos orillas del Mediterráneo.")],
     ),
     "ar": dict(
-        nav_doc="الشباب", nav_fiches="البطاقات", nav_parcours="المسار", nav_etudes="الدراسات",
+        nav_doc="الشباب", nav_fiches="مفاتيح الفهم", nav_parcours="المسار", nav_etudes="الدراسات",
         tagline="الربط بين القانون والمجالات الترابية والإعلام، من ضفة إلى أخرى في المتوسط.",
         role="باحث · القانون الجنائي المقارن، العلوم السياسية والعلاقات الدولية",
         n_fiches="بطاقة في القانون الجنائي المغربي", n_langs="لغات عمل",

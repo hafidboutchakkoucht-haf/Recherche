@@ -27,6 +27,7 @@ publié sur https://hafidboutchakkoucht.crossborders.ngo (GitHub Pages, branche 
 | Quoi | Où |
 | --- | --- |
 | Accueil (parcours, ressources, libellés) et page des fiches, 4 langues | `accueil.py` |
+| Rubrique « Clés de lecture » (page `fiches/`, porte d’entrée de toutes les collections de fiches) | `CLES` et `fiches_page` dans `build.py` |
 | Textes des études, biographie | `contenu.py` ; traductions espagnol et arabe : `traductions.py` |
 | Jeunesses, travaux en cours, page « Autres engagements » | `sections.py` |
 | Vidéothèque | `videotheque.py`, fichiers dans `media/videos/` |

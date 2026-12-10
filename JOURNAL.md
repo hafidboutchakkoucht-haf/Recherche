@@ -2,6 +2,12 @@
 
 Entrées les plus récentes en haut. Chaque conversation ajoute une entrée à la fin de son travail.
 
+## 2026-12-10 (nuit) — Rubrique « Clés de lecture »
+- L’entrée de menu « Fiches » devient « Clés de lecture » (EN Key readings, ES Claves de lectura, AR مفاتيح الفهم), nom choisi pour valoriser le travail du chercheur.
+- La page `fiches/` devient la porte d’entrée de toutes les fiches de synthèse : Géopolitique (50), Droit pénal Maroc–France (section `#droit`, inchangée), Science politique et Économie politique « à paraître ».
+- Textes dans `CLES` (`build.py`) ; libellé du menu dans `sections.py`. Fil d’Ariane « Clés de lecture » ajouté aux pages de géopolitique.
+- Pour une nouvelle collection : ajouter une ligne dans `CLES` et dans la liste `colls` de `fiches_page`, puis retirer la mention « à paraître ».
+
 ## 2026-12-10 (soir) — Accès aux fiches de géopolitique
 - L’auteur ne trouvait pas les fiches : le seul lien était dans « Ressources » en bas de l’accueil.
 - Ajout d’un encart « Nouveau · La géopolitique en 50 fiches » en haut de la page Fiches, dans les quatre langues (`GEO_LINK` dans `build.py`).

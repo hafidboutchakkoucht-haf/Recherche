@@ -240,6 +240,26 @@ def home(lang):
          head_extra=f'<script type="application/ld+json">{json.dumps(person, ensure_ascii=False)}</script>')
 
 
+CLES = {
+    "fr": dict(k="Fiches de synthèse", h="Clés de lecture", lead="Des fiches de synthèse pour comprendre le monde contemporain : géopolitique, droit, science politique, économie. Chaque fiche est sourcée, datée et pensée pour les étudiants, les journalistes et les décideurs.", soon="À paraître", fr="",
+               geo=("50 fiches · 9 thèmes", "Des théories de la puissance aux scénarios pour 2030 : puissances, conflits, espaces stratégiques et grands débats contemporains."),
+               droit=("{n} fiches · Maroc et France", "Deux séries en miroir : le texte officiel, les règles à connaître, un cas pratique et le piège à éviter."),
+               sp=("Science politique", "Régimes, institutions, partis, élections et action publique."), eco=("Économie politique", "Croissance, finances publiques, commerce et développement.")),
+    "en": dict(k="Study sheets", h="Key readings", lead="Concise study sheets to understand today’s world: geopolitics, law, political science, economics. Every sheet is sourced, dated and written for students, journalists and decision-makers.", soon="Forthcoming", fr=" (in French)",
+               geo=("50 sheets · 9 themes", "From theories of power to scenarios for 2030: powers, conflicts, strategic spaces and the great contemporary debates."),
+               droit=("{n} sheets · Morocco and France", "Two mirror series: the official text, the rules to know, a case study and the trap to avoid."),
+               sp=("Political science", "Regimes, institutions, parties, elections and public policy."), eco=("Political economy", "Growth, public finance, trade and development.")),
+    "es": dict(k="Fichas de síntesis", h="Claves de lectura", lead="Fichas de síntesis para comprender el mundo contemporáneo: geopolítica, derecho, ciencia política, economía. Cada ficha está documentada, fechada y pensada para estudiantes, periodistas y responsables públicos.", soon="De próxima aparición", fr=" (en francés)",
+               geo=("50 fichas · 9 temas", "De las teorías del poder a los escenarios para 2030: potencias, conflictos, espacios estratégicos y grandes debates contemporáneos."),
+               droit=("{n} fichas · Marruecos y Francia", "Dos series en espejo: el texto oficial, las reglas clave, un caso práctico y la trampa que evitar."),
+               sp=("Ciencia política", "Regímenes, instituciones, partidos, elecciones y acción pública."), eco=("Economía política", "Crecimiento, finanzas públicas, comercio y desarrollo.")),
+    "ar": dict(k="بطاقات تركيبية", h="مفاتيح الفهم", lead="بطاقات تركيبية لفهم العالم المعاصر: الجيوسياسة، القانون، العلوم السياسية، الاقتصاد. كل بطاقة موثّقة المصادر ومؤرّخة، وموجّهة إلى الطلبة والصحفيين وصنّاع القرار.", soon="قريبًا", fr=" (بالفرنسية)",
+               geo=("50 بطاقة · 9 محاور", "من نظريات القوة إلى سيناريوهات 2030: القوى الكبرى، النزاعات، الفضاءات الاستراتيجية وأبرز النقاشات المعاصرة."),
+               droit=("{n} بطاقة · المغرب وفرنسا", "سلسلتان متقابلتان: النص الرسمي، القواعد الأساسية، حالة تطبيقية والخطأ الذي يجب تجنّبه."),
+               sp=("العلوم السياسية", "الأنظمة، المؤسسات، الأحزاب، الانتخابات والسياسات العمومية."), eco=("الاقتصاد السياسي", "النمو، المالية العامة، التجارة والتنمية.")),
+}
+
+
 def fiches_page(lang):
     u = UI[lang]
     path = ACC.FI_DIR[lang]
@@ -255,12 +275,24 @@ def fiches_page(lang):
     ffilters = f'<button class="f" type="button" data-f="all" aria-pressed="true">{u["f_all"]}</button>' + "".join(f'<button class="f" type="button" data-f="sys:{sy}" aria-pressed="false">{e(u["f_" + sy])}</button>' for sy in ("ma", "fr"))
     quiz = [{"n": f["n"], "q": f["q"], "r": f["r"], "t": u["f_" + sy] + " · " + f["title"], "u": f"{r}{fd}/{f['slug']}/"} for sy, fd, f in allf]
     a = ACC.A[lang]
-    body = f"""<div class="wrap article" id="fiches" data-library>
+    c = CLES[lang]
+    colls = f"""
+    <li><p class="bmeta">{e(c['geo'][0])}</p><h3><a href="{r}{GEO.G_DIR}/" hreflang="fr">{e(GEO_LINK[lang][1].rstrip(' →←'))}</a>{e(c['fr'])}</h3><p class="bsub">{e(c['geo'][1])}</p></li>
+    <li><p class="bmeta">{e(c['droit'][0].format(n=len(FICHES) + len(FICHES_FR)))}</p><h3><a href="#droit">{e(a['fi_title'])}</a></h3><p class="bsub">{e(c['droit'][1])}</p></li>
+    <li class="soon"><p class="bmeta">{e(c['soon'])}</p><h3>{e(c['sp'][0])}</h3><p class="bsub">{e(c['sp'][1])}</p></li>
+    <li class="soon"><p class="bmeta">{e(c['soon'])}</p><h3>{e(c['eco'][0])}</h3><p class="bsub">{e(c['eco'][1])}</p></li>"""
+    body = f"""<div class="wrap article cles">
+  <p class="label">{e(c['k'])}</p>
+  <h1>{e(c['h'])}</h1>
+  <p class="lead">{e(c['lead'])}</p>
+  <ol class="biblio colls">{colls}
+  </ol>
+</div>
+<section class="wrap" id="droit"><div id="fiches" data-library>
   <p class="label">{e(strip_no(u['f_k']))}</p>
-  <h1>{e(a['fi_title'])}</h1>
+  <h2>{e(a['fi_title'])}</h2>
   <p class="lead">{e(u['f_p'])}</p>
   <p class="small">{e(u['f_note'])}</p>
-  <a class="next" href="{r}{GEO.G_DIR}/" hreflang="fr"><span class="label">{e(GEO_LINK[lang][0])}</span><strong>{e(GEO_LINK[lang][1])}</strong></a>
   <p class="dl"><a class="chip fill" href="{r}telechargements/qanoun-clair-pack-1.pdf" download>{e(u['f_pack_ma'])}</a><a class="chip" href="{r}telechargements/droit-clair-france.pdf" download>{e(u['f_pack_fr'])}</a></p>
   <div class="toolbar" style="margin-top:28px"><input class="search" type="search" placeholder="{e(u['f_search'])}" aria-label="{e(u['f_search'])}"><div class="filters">{ffilters}</div></div>
   <div class="fgrid">{fcards}
@@ -272,8 +304,8 @@ def fiches_page(lang):
     <script type="application/json">{json.dumps({"fiche": u["f_fiche"], "items": quiz}, ensure_ascii=False).replace("<", "\\u003c")}</script>
   </div>
   <p class="small" style="margin-top:18px">{e(u['f_updated'])} {e(u['f_updated_fr'])} {e(u['f_disc'])}</p>
-</div>"""
-    page(lang, path, ACC.FI_DIR, f"{a['fi_title']} — {AUTHOR} · {SITE_TITLE[lang]}", u["f_p"][:155].rsplit(" ", 1)[0] + "…", body)
+</div></section>"""
+    page(lang, path, ACC.FI_DIR, f"{c['h']} — {c['k']} · {AUTHOR}", c["lead"][:155].rsplit(" ", 1)[0] + "…", body)
 
 
 import re as _re  # noqa: E402
@@ -317,7 +349,7 @@ def geo_index():
           "inLanguage": "fr", "url": f"{SITE}/{path}/", "description": T["lead"],
           "hasPart": [{"@type": "LearningResource", "name": f["title"], "url": f"{SITE}/{path}/{f['slug']}/", "position": f["n"]} for f in GEO.FICHES]}
     body = f"""<div class="wrap article geo" id="geo" data-library>
-  <p class="label">{len(GEO.FICHES)} fiches · {len(GEO.THEMES)} thèmes · édition de {GEO.EDITION}</p>
+  <p class="label"><a href="../fiches/">Clés de lecture</a> · {len(GEO.FICHES)} fiches · {len(GEO.THEMES)} thèmes · édition de {GEO.EDITION}</p>
   <h1>{T['title']}</h1>
   <p class="sub">{T['sub']}</p>
   <p class="lead">{T['lead']}</p>
@@ -347,7 +379,7 @@ def geo_fiche(f, prev, nxt):
           "author": {"@type": "Person", "name": AUTHOR}, "position": f["n"], "keywords": ", ".join(f["notions"]),
           "isPartOf": {"@type": "CreativeWorkSeries", "name": T["title"], "url": f"{SITE}/{GEO.G_DIR}/"}}
     body = f"""<div class="wrap article geo gf">
-  <p class="label"><a href="../">{T['title']}</a> · {T['fiche']} {f['n']} / {len(GEO.FICHES)}</p>
+  <p class="label"><a href="../../fiches/">Clés de lecture</a> · <a href="../">{T['title']}</a> · {T['fiche']} {f['n']} / {len(GEO.FICHES)}</p>
   {geo_plan(r, f['theme'])}
   <p class="gtag">{T['theme']} {f['theme']} · {e(th)}</p>
   <h1>{e(f['title'])}</h1>
