@@ -2,6 +2,10 @@
 
 Entrées les plus récentes en haut. Chaque conversation ajoute une entrée à la fin de son travail.
 
+## 2026-12-10 (soir) — Accès aux fiches de géopolitique
+- L’auteur ne trouvait pas les fiches : le seul lien était dans « Ressources » en bas de l’accueil.
+- Ajout d’un encart « Nouveau · La géopolitique en 50 fiches » en haut de la page Fiches, dans les quatre langues (`GEO_LINK` dans `build.py`).
+
 ## 2026-12-10 — Nouvelle ressource : « La géopolitique en 50 fiches »
 - Page `geopolitique/` (sommaire, plan en 9 thèmes, recherche et filtres) et 50 pages de fiches : l’essentiel, repères datés, analyse, lecture critique, notions clés, sources numérotées, citation, fiche précédente et suivante.
 - Données dans `geopolitique.json`, libellés dans `geopolitique.py`, génération dans `build.py` ; actualité arrêtée au 9 décembre 2026.

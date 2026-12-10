@@ -260,6 +260,7 @@ def fiches_page(lang):
   <h1>{e(a['fi_title'])}</h1>
   <p class="lead">{e(u['f_p'])}</p>
   <p class="small">{e(u['f_note'])}</p>
+  <a class="next" href="{r}{GEO.G_DIR}/" hreflang="fr"><span class="label">{e(GEO_LINK[lang][0])}</span><strong>{e(GEO_LINK[lang][1])}</strong></a>
   <p class="dl"><a class="chip fill" href="{r}telechargements/qanoun-clair-pack-1.pdf" download>{e(u['f_pack_ma'])}</a><a class="chip" href="{r}telechargements/droit-clair-france.pdf" download>{e(u['f_pack_fr'])}</a></p>
   <div class="toolbar" style="margin-top:28px"><input class="search" type="search" placeholder="{e(u['f_search'])}" aria-label="{e(u['f_search'])}"><div class="filters">{ffilters}</div></div>
   <div class="fgrid">{fcards}
@@ -278,6 +279,7 @@ def fiches_page(lang):
 import re as _re  # noqa: E402
 import geopolitique as GEO  # noqa: E402
 
+GEO_LINK = {"fr": ("Nouveau · 50 fiches, 9 thèmes", "La géopolitique en 50 fiches →"), "en": ("New · 50 sheets, 9 themes (in French)", "Geopolitics in 50 sheets →"), "es": ("Nuevo · 50 fichas, 9 temas (en francés)", "La geopolítica en 50 fichas →"), "ar": ("جديد · 50 بطاقة، 9 محاور (بالفرنسية)", "الجيوسياسة في 50 بطاقة ←")}
 GEO_ALT = {"fr": GEO.G_DIR, "en": "en", "es": "es", "ar": "ar"}
 
 
